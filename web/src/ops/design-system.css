@@ -1,0 +1,2635 @@
+/* ===========================================================================
+   Ops design system — primitive dùng chung cho mọi trang admin.
+
+   Hình khối + typography lấy từ T-Ran AI (D:/3d_hermes_bot/web/src/styles:
+   components.css, forms.css, overlays.css, shell.css). Bảng màu giữ nguyên của
+   Threadrop (teal — nền sáng). Token ở ./tokens.css.
+
+   Hai lớp selector:
+     1. Class mới  .ops-btn / .ops-input / .ops-badge …  (primitive ở ./ui.tsx)
+     2. Class cũ   .btn.pri / .inp / .tag / .tabs …      (trang chưa refactor)
+
+   Trang cũ KHÔNG được hỏng: mọi class cũ giữ nguyên tên và vị trí trong markup,
+   chỉ thay hình khối. Vì vậy lớp tương thích lặp lại cùng giá trị của lớp mới.
+   =========================================================================== */
+
+/* Phạm vi: shell Ops + portal (Modal/Toast/Select) nằm ngoài .ops-app. */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) {
+  font-family: var(--ops-font);
+  color: var(--ops-ink);
+}
+
+/* ---------------------------------------------------------------------------
+   Nút
+   ------------------------------------------------------------------------- */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: var(--ops-control);
+  padding: 0 12px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius);
+  background: var(--ops-surface);
+  color: var(--ops-ink);
+  font: var(--ops-w-medium) var(--ops-text-sm) / 1 var(--ops-font);
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn:hover:not(:disabled) {
+  background: var(--ops-subtle);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn:focus-visible {
+  outline: none;
+  border-color: var(--ops-accent);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-variant='primary'] {
+  border-color: var(--ops-accent);
+  background: var(--ops-accent);
+  color: var(--ops-on-accent);
+  box-shadow: var(--ops-shadow-sm);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-variant='primary']:hover:not(:disabled) {
+  border-color: var(--ops-accent-hover);
+  background: var(--ops-accent-hover);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-variant='ghost'] {
+  border-color: transparent;
+  background: transparent;
+  color: var(--ops-muted);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-variant='ghost']:hover:not(:disabled) {
+  background: var(--ops-subtle);
+  color: var(--ops-ink);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-variant='danger'] {
+  border-color: var(--ops-danger-line);
+  background: var(--ops-surface);
+  color: var(--ops-danger);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-variant='danger']:hover:not(:disabled) {
+  border-color: var(--ops-danger-hover-line);
+  background: var(--ops-danger-soft);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-size='sm'] {
+  height: var(--ops-control-sm);
+  padding: 0 10px;
+  font-size: var(--ops-text-xs);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[data-size='icon'] {
+  width: var(--ops-control);
+  padding: 0;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-btn[aria-busy='true'] {
+  cursor: progress;
+}
+
+/* Vòng xoay trong nút: giữ chiều cao nút không nhảy khi đổi chữ → spinner. */
+.ops-btn-spin {
+  width: 13px;
+  height: 13px;
+  flex: none;
+  border: 2px solid currentcolor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  opacity: 0.75;
+  animation: ops-spin 0.7s linear infinite;
+}
+
+@keyframes ops-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ops-btn-spin {
+    animation-duration: 2.4s;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Nhập liệu
+   ------------------------------------------------------------------------- */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input,
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-select {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: var(--ops-control);
+  padding: 0 10px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius);
+  background: var(--ops-surface);
+  color: var(--ops-ink);
+  font: var(--ops-w-normal) var(--ops-text-sm) / 1.3 var(--ops-font);
+  box-shadow: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input:hover:not(:disabled),
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-select:hover:not(:disabled) {
+  border-color: var(--ops-line-hover);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input:focus,
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input:focus-within,
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-select:focus-visible {
+  outline: none;
+  border-color: var(--ops-mint);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+/* Trạng thái của Input nằm trên wrapper (`data-state`) — state gốc vẫn ở <input>
+   (`aria-invalid`, `disabled`) để ARIA và hành vi native không đổi. */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input[data-state='disabled'],
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input:has(> input:disabled),
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input:has(> textarea:disabled) {
+  background: var(--ops-inset);
+  border-color: var(--ops-line);
+  color: var(--ops-faint);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input[data-state='invalid'],
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input:has(> input[aria-invalid='true']) {
+  border-color: var(--ops-danger-line);
+  background: var(--ops-danger-soft);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input[data-state='invalid']:focus-within,
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input:has(> input[aria-invalid='true']):focus-within {
+  border-color: var(--ops-danger);
+  box-shadow: 0 0 0 3px rgb(185 28 28 / 14%);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input[data-state='disabled'] > input,
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .ops-input > input:disabled {
+  cursor: not-allowed;
+}
+
+/* Input là <label> bọc <input>: khung nằm ở label, ô nhập trong suốt. */
+.ops-input > input,
+.ops-input > textarea {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.ops-input > input::placeholder,
+.ops-input > textarea::placeholder {
+  color: var(--ops-faint);
+}
+
+.ops-input > textarea {
+  padding: 8px 0;
+  resize: vertical;
+  line-height: var(--ops-leading);
+}
+
+.ops-input--area {
+  height: auto;
+  min-height: 88px;
+  align-items: stretch;
+  padding: 8px 10px;
+}
+
+.ops-input-icon {
+  flex: none;
+  display: inline-flex;
+  color: var(--ops-faint);
+}
+
+.ops-input-affix {
+  flex: none;
+  color: var(--ops-faint);
+  font-size: var(--ops-text-2xs);
+}
+
+.ops-select {
+  justify-content: space-between;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ops-select[data-placeholder='true'] .ops-select-value {
+  color: var(--ops-faint);
+}
+
+.ops-select-chevron {
+  flex: none;
+  color: var(--ops-faint);
+  transition: transform 0.16s;
+}
+
+.ops-select[aria-expanded='true'] .ops-select-chevron {
+  transform: rotate(180deg);
+}
+
+/* Ô tìm kiếm dạng viên thuốc có phím tắt "/" như bản cũ. */
+.ops-kbd {
+  flex: none;
+  padding: 1px 5px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius-xs);
+  color: var(--ops-faint);
+  font: var(--ops-w-normal) var(--ops-text-2xs) / 1.4 var(--ops-font);
+}
+
+/* Nhãn trường: chữ thường, nhỏ, không viết hoa như bản storefront. */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-portal) .ops-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1.5 var(--ops-font);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Checkbox
+   ------------------------------------------------------------------------- */
+/* Bản native (input[type=checkbox]): dùng accent-color, vẫn nhận indeterminate
+   của trình duyệt nên không phải tự vẽ dấu gạch. */
+.ops-checkbox {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--ops-accent);
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.ops-checkbox:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.ops-check {
+  position: relative;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius-xs);
+  background: var(--ops-surface);
+  color: transparent;
+  cursor: pointer;
+  transition: background-color 0.14s, border-color 0.14s;
+  vertical-align: middle;
+}
+
+.ops-check:hover:not(:disabled) {
+  border-color: var(--ops-accent);
+}
+
+.ops-check:focus-visible {
+  outline: 2px solid var(--ops-accent);
+  outline-offset: 2px;
+}
+
+.ops-check[aria-checked='true'],
+.ops-check[aria-checked='mixed'] {
+  border-color: var(--ops-accent);
+  background: var(--ops-accent);
+  color: var(--ops-on-accent);
+}
+
+.ops-check[aria-checked='mixed'] svg {
+  display: none;
+}
+
+.ops-check[aria-checked='mixed']::after {
+  content: '';
+  width: 8px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentcolor;
+}
+
+.ops-check:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ops-check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--ops-text-sm);
+  cursor: pointer;
+}
+
+/* ---------------------------------------------------------------------------
+   Badge / nhãn trạng thái
+   ------------------------------------------------------------------------- */
+.ops-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--ops-radius-pill);
+  background: var(--ops-off-soft);
+  color: var(--ops-off);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1 var(--ops-font);
+  white-space: nowrap;
+}
+
+.ops-badge::before {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentcolor;
+  opacity: 0.85;
+}
+
+.ops-badge[data-plain='true']::before {
+  display: none;
+}
+
+.ops-badge[data-tone='ok'] {
+  background: var(--ops-ok-soft);
+  color: var(--ops-ok);
+}
+
+.ops-badge[data-tone='warn'] {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+.ops-badge[data-tone='danger'] {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+.ops-badge[data-tone='info'] {
+  background: var(--ops-info-soft);
+  color: var(--ops-info);
+}
+
+.ops-badge[data-tone='accent'] {
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+}
+
+.ops-badge[data-tone='off'] {
+  background: var(--ops-off-soft);
+  color: var(--ops-off);
+}
+
+/* Bộ đếm nhỏ trong tab / chip. */
+.ops-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: var(--ops-radius-pill);
+  background: var(--ops-inset);
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-2xs) / 1 var(--ops-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.ops-count[data-tone='danger'] {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+.ops-count[data-tone='warn'] {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+/* ---------------------------------------------------------------------------
+   Tabs
+   ------------------------------------------------------------------------- */
+.ops-tabs {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  border-bottom: 1px solid var(--ops-line);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.ops-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.ops-tab {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 42px;
+  padding: 0 0 0 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-sm) / 1 var(--ops-font);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.14s, border-color 0.14s;
+}
+
+.ops-tab:hover {
+  color: var(--ops-ink);
+}
+
+.ops-tab[aria-selected='true'] {
+  border-bottom-color: var(--ops-accent);
+  color: var(--ops-accent);
+  font-weight: var(--ops-w-strong);
+}
+
+.ops-tab[aria-selected='true'] .ops-count {
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+}
+
+.ops-tab[disabled] {
+  color: var(--ops-faint);
+  cursor: not-allowed;
+}
+
+/* ---------------------------------------------------------------------------
+   Bảng
+   ------------------------------------------------------------------------- */
+/* ---------------------------------------------------------------------------
+   Bảng — hợp đồng cuộn (xem chú thích `Table` trong ui.tsx):
+
+   Wrapper LUÔN là vùng cuộn có chiều cao giới hạn (`--ops-table-max`) → header
+   `position: sticky` dính đúng vào mép trên của wrapper khi cuộn thật, và bảng dài
+   không kéo cả trang. Wrapper cũng lo cuộn ngang cho bảng rộng.
+
+   `data-scroll="none"` (consumer truyền `maxHeight="none"`): tắt vùng cuộn, để
+   header ăn theo scroll ancestor — chỉ dùng khi bảng nằm gọn trong khung cuộn của
+   trang.
+
+   Trước đây wrapper là `overflow: auto` nhưng KHÔNG có chiều cao giới hạn → nó cao
+   bằng bảng (2282px) nên không có gì cuộn bên trong, và `sticky` không bám vào đâu.
+   ------------------------------------------------------------------------- */
+.ops-table-wrap {
+  width: 100%;
+  overflow: auto;
+  max-height: var(--ops-table-max, calc(100vh - 300px));
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+.ops-table-wrap[data-scroll='none'] {
+  overflow: visible;
+  max-height: none;
+}
+
+.ops-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--ops-text-sm);
+  color: var(--ops-ink);
+}
+
+.ops-table > thead > tr > th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  height: 42px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--ops-line);
+  background: var(--ops-subtle);
+  color: var(--ops-faint);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1.2 var(--ops-font);
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* Cột chọn dòng hẹp, dính trái để không trôi khi bảng cuộn ngang. */
+.ops-table > thead > tr > th.ops-table-pick,
+.ops-table > tbody > tr > td.ops-table-pick {
+  position: sticky;
+  left: 0;
+  width: 40px;
+  padding-right: 4px;
+  background: inherit;
+}
+
+.ops-table > thead > tr > th.ops-table-pick {
+  background: var(--ops-subtle);
+  z-index: 3;
+}
+
+.ops-table > tbody > tr > td {
+  height: 56px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--ops-line);
+  vertical-align: middle;
+}
+
+.ops-table > tbody > tr:last-child > td {
+  border-bottom: 0;
+}
+
+/* Chữ trong ô được xuống dòng thay vì cắt cứng khi cột quá hẹp. */
+.ops-table > tbody > tr > td.ops-cell-wrap {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.ops-table > tbody > tr:hover > td {
+  background: var(--ops-subtle);
+}
+
+.ops-table > tbody > tr[aria-selected='true'] > td {
+  background: var(--ops-accent-soft);
+}
+
+.ops-table > tbody > tr[aria-selected='true']:hover > td {
+  background: var(--ops-accent-soft-hover);
+}
+
+.ops-table > tbody > tr[data-clickable='true'] {
+  cursor: pointer;
+}
+
+.ops-table > tbody > tr.ops-table-empty > td {
+  border-bottom: 0;
+  padding: 0;
+}
+
+/* ---------------------------------------------------------------------------
+   Phân trang
+   ------------------------------------------------------------------------- */
+.ops-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px 0;
+  color: var(--ops-muted);
+  font-size: var(--ops-text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.ops-pagination-size {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ops-faint);
+  font-size: var(--ops-text-xs);
+}
+
+.ops-pagination-size .ops-select,
+:is(.app.ops-app, .ops-portal) .ops-pagination .ops-select {
+  width: auto;
+  min-width: 72px;
+  height: var(--ops-control-sm);
+  padding: 0 26px 0 9px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius-sm);
+  background: var(--ops-surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23667085' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 8px center;
+  appearance: none;
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1.4 var(--ops-font);
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.ops-pagination .ops-select:hover {
+  border-color: var(--ops-line-hover);
+}
+
+.ops-pagination .ops-select:focus-visible {
+  outline: none;
+  border-color: var(--ops-mint);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+.ops-pagination-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ops-pagination-range {
+  min-width: 96px;
+  text-align: right;
+  color: var(--ops-muted);
+  white-space: nowrap;
+}
+
+.ops-pagination-group .ops-btn {
+  height: var(--ops-control-sm);
+}
+
+/* ---------------------------------------------------------------------------
+   Trạng thái rỗng + khung xương
+   ------------------------------------------------------------------------- */
+.ops-empty {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.ops-empty-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 4px;
+  border-radius: var(--ops-radius);
+  background: var(--ops-subtle);
+  color: var(--ops-faint);
+}
+
+.ops-empty-title {
+  font-size: var(--ops-text-md);
+  font-weight: var(--ops-w-strong);
+  color: var(--ops-ink);
+}
+
+.ops-empty-desc {
+  max-width: 440px;
+  color: var(--ops-muted);
+  font-size: var(--ops-text-sm);
+  line-height: 1.6;
+}
+
+.ops-empty-actions {
+  display: inline-flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ops-skeleton {
+  display: block;
+  border-radius: var(--ops-radius-xs);
+  background: linear-gradient(
+    90deg,
+    var(--ops-subtle) 25%,
+    var(--ops-inset) 37%,
+    var(--ops-subtle) 63%
+  );
+  background-size: 400% 100%;
+  animation: ops-skeleton-sweep 1.4s ease infinite;
+}
+
+.ops-skeleton[data-shape='text'] {
+  height: 12px;
+}
+
+/* Khung xương dạng bảng (bản candidate): mỗi dòng là một lưới 3 cột. */
+.ops-skeleton--table {
+  display: block;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius);
+  background: var(--ops-surface);
+  overflow: hidden;
+  animation: none;
+}
+
+.ops-skeleton--table > div {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  align-items: center;
+  gap: 32px;
+  min-height: 56px;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--ops-line);
+}
+
+.ops-skeleton--table > div:last-child {
+  border-bottom: 0;
+}
+
+.ops-skeleton--table .skel {
+  display: block;
+  height: 12px;
+  border-radius: var(--ops-radius-xs);
+  background: linear-gradient(
+    90deg,
+    var(--ops-subtle) 25%,
+    var(--ops-inset) 37%,
+    var(--ops-subtle) 63%
+  );
+  background-size: 400% 100%;
+  animation: ops-skeleton-sweep 1.4s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ops-skeleton--table .skel {
+    animation: none;
+  }
+}
+
+.ops-skeleton[data-shape='title'] {
+  height: 22px;
+  border-radius: var(--ops-radius-sm);
+}
+
+.ops-skeleton[data-shape='control'] {
+  height: var(--ops-control);
+  border-radius: var(--ops-radius);
+}
+
+.ops-skeleton[data-shape='card'] {
+  height: 96px;
+  border-radius: var(--ops-radius-lg);
+}
+
+@keyframes ops-skeleton-sweep {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ops-skeleton {
+    animation: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Modal: backdrop mờ phủ TOÀN viewport (portal ra body → thoát mọi transform
+   của khung trang, nên luôn phủ cả sidebar).
+   ------------------------------------------------------------------------- */
+.ops-modal-bg {
+  position: fixed;
+  inset: 0;
+  z-index: var(--ops-z-modal, 100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--ops-overlay, rgb(15 23 42 / 44%));
+  backdrop-filter: blur(3px);
+  animation: ops-modal-fade 0.16s ease-out;
+}
+
+.ops-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(520px, 100%);
+  max-height: calc(100vh - 40px);
+  background: var(--ops-surface);
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  box-shadow: var(--ops-shadow-lg);
+  color: var(--ops-ink);
+  animation: ops-modal-pop 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ops-dialog[data-size='wide'] {
+  width: min(820px, 100%);
+}
+
+.ops-dialog[data-size='sm'] {
+  width: min(420px, 100%);
+}
+
+.ops-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex: none;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--ops-line);
+}
+
+.ops-dialog-title {
+  margin: 0;
+  font-size: var(--ops-text-lg);
+  font-weight: var(--ops-w-strong);
+  line-height: var(--ops-leading-tight);
+  letter-spacing: var(--ops-tracking-tight);
+}
+
+.ops-dialog-desc {
+  margin: 4px 0 0;
+  color: var(--ops-muted);
+  font-size: var(--ops-text-xs);
+  line-height: 1.55;
+}
+
+.ops-dialog-close {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: var(--ops-control-sm);
+  height: var(--ops-control-sm);
+  margin: -2px -6px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ops-radius-sm);
+  background: transparent;
+  color: var(--ops-faint);
+  cursor: pointer;
+}
+
+.ops-dialog-close:hover {
+  background: var(--ops-subtle);
+  color: var(--ops-ink);
+}
+
+.ops-dialog-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px;
+  font-size: var(--ops-text-base);
+}
+
+.ops-dialog-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: none;
+  padding: 12px 20px;
+  border-top: 1px solid var(--ops-line);
+  background: var(--ops-subtle);
+}
+
+.ops-dialog-error {
+  margin-top: 16px;
+  padding: 10px 12px;
+  border: 1px solid var(--ops-danger-line);
+  border-radius: var(--ops-radius);
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+  font-size: var(--ops-text-sm);
+}
+
+@keyframes ops-modal-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ops-modal-pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Toast
+   ------------------------------------------------------------------------- */
+/* Toast của bản candidate dùng class trạng thái trần (`.ops-toast.warn`) chứ
+   không phải data-tone; giữ cả hai để bản mới và cũ cùng chạy. */
+.ops-toast.warn {
+  border-color: var(--ops-warn-line);
+}
+
+.ops-toast.warn .ops-toast-mark {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+.ops-toast.danger {
+  border-color: var(--ops-danger-line);
+}
+
+.ops-toast.danger .ops-toast-mark {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+.ops-toast-stack {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 150;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: min(400px, calc(100vw - 32px));
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+  pointer-events: none;
+}
+
+/* Toast là item trong stack, KHÔNG tự định vị. `index.css` còn rule cũ
+   `.ops-toast { position: fixed; right: 24px; bottom: 24px; max-width: … }` áp cho
+   cả toast đơn lẻ; nếu không reset, mọi toast xếp chồng cùng toạ độ và đè lên nhau.
+   Chỉ container (`.ops-toast-stack`) được `position: fixed`. */
+.ops-toast-stack > .ops-toast,
+.ops-toast-stack .ops-toast {
+  position: static;
+  inset: auto;
+  right: auto;
+  bottom: auto;
+  left: auto;
+  top: auto;
+  width: auto;
+  max-width: none;
+  margin: 0;
+}
+
+.ops-toast {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 10px 10px 12px;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  background: var(--ops-surface);
+  box-shadow: var(--ops-shadow-lg);
+  color: var(--ops-ink);
+  font-size: var(--ops-text-sm);
+  line-height: 1.45;
+  pointer-events: auto;
+  animation: ops-toast-in 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ops-toast-mark {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--ops-ok-soft);
+  color: var(--ops-ok);
+}
+
+.ops-toast[data-tone='warn'] {
+  border-color: var(--ops-warn-line);
+}
+
+.ops-toast[data-tone='warn'] .ops-toast-mark {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+.ops-toast[data-tone='danger'] {
+  border-color: var(--ops-danger-line);
+}
+
+.ops-toast[data-tone='danger'] .ops-toast-mark {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+.ops-toast-body {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ops-toast-close {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ops-radius-xs);
+  background: transparent;
+  color: var(--ops-faint);
+  cursor: pointer;
+}
+
+.ops-toast-close:hover {
+  background: var(--ops-subtle);
+  color: var(--ops-ink);
+}
+
+@keyframes ops-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ops-modal-bg,
+  .ops-dialog,
+  .ops-toast,
+  .ops-toast-stack {
+    animation: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Page header: tiêu đề + mô tả bên trái, action bên phải
+   ------------------------------------------------------------------------- */
+.ops-page-description {
+  margin: 0;
+  color: var(--ops-muted);
+  font-size: var(--ops-text-sm);
+  line-height: 1.55;
+}
+
+/* Hàng tiêu đề trang của bản candidate: <div class="between orders-heading">. */
+.ops-app .orders-heading {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.ops-page {
+  width: 100%;
+  max-width: var(--ops-page-max, 1680px);
+  margin: 0 auto;
+  padding: 28px var(--ops-page-pad, 32px) 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ops-page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ops-page-head-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ops-page-title {
+  margin: 0;
+  font-size: var(--ops-text-2xl);
+  font-weight: var(--ops-w-strong);
+  line-height: var(--ops-leading-tight);
+  letter-spacing: var(--ops-tracking-tight);
+  color: var(--ops-ink);
+}
+
+.ops-page-desc {
+  margin: 0;
+  color: var(--ops-muted);
+  font-size: var(--ops-text-sm);
+  line-height: 1.55;
+}
+
+.ops-page-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ---------------------------------------------------------------------------
+   Card / khối nội dung
+   ------------------------------------------------------------------------- */
+.ops-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--ops-surface);
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  box-shadow: var(--ops-shadow-sm);
+}
+
+.ops-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 12px 16px 0;
+}
+
+.ops-card-title {
+  font-size: var(--ops-text-md);
+  font-weight: var(--ops-w-strong);
+  letter-spacing: -0.005em;
+}
+
+.ops-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.ops-card-body {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 16px 16px;
+}
+
+.ops-card-body--flush {
+  padding: 8px 0 4px;
+}
+
+/* ===========================================================================
+   LỚP TƯƠNG THÍCH — class cũ của các trang chưa refactor (lượt 2).
+   Giữ nguyên tên, đổi hình khối để đồng bộ. Trang cũ chỉ cần thêm `ops-app`.
+   =========================================================================== */
+
+/* ----- Nút: .btn .btn.pri .btn.ghost .btn.sm .btn.danger .btn.ai ----- */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: var(--ops-control);
+  padding: 0 12px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius);
+  background: var(--ops-surface);
+  color: var(--ops-ink);
+  font: var(--ops-w-medium) var(--ops-text-sm) / 1 var(--ops-font);
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+  box-shadow: none;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn:hover:not(:disabled) {
+  background: var(--ops-subtle);
+  border-color: var(--ops-line-strong);
+  transform: none;
+  box-shadow: none;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn:active:not(:disabled) {
+  transform: none;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn:focus-visible {
+  outline: none;
+  border-color: var(--ops-accent);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.sm {
+  height: var(--ops-control-sm);
+  padding: 0 10px;
+  font-size: var(--ops-text-xs);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.pri {
+  border-color: var(--ops-accent);
+  background: var(--ops-accent);
+  color: var(--ops-on-accent);
+  box-shadow: var(--ops-shadow-sm);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.pri:hover:not(:disabled) {
+  border-color: var(--ops-accent-hover);
+  background: var(--ops-accent-hover);
+  box-shadow: var(--ops-shadow-sm);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--ops-muted);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.ghost:hover:not(:disabled) {
+  background: var(--ops-subtle);
+  color: var(--ops-ink);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.ai {
+  border-color: var(--ops-accent-line);
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+  font-weight: var(--ops-w-strong);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.danger {
+  border-color: var(--ops-danger-solid);
+  background: var(--ops-danger-solid);
+  color: var(--ops-on-accent);
+  box-shadow: none;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.danger:hover:not(:disabled) {
+  border-color: var(--ops-danger);
+  background: var(--ops-danger);
+  box-shadow: none;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.danger-ghost {
+  border-color: var(--ops-line-strong);
+  background: var(--ops-surface);
+  color: var(--ops-danger);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .btn.danger-ghost:hover:not(:disabled) {
+  border-color: var(--ops-danger-line);
+  background: var(--ops-danger-soft);
+}
+
+/* ----- Ô nhập cũ: .inp, .search (label bọc input) ----- */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .inp {
+  height: var(--ops-control);
+  padding: 0 10px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius);
+  background: var(--ops-surface);
+  color: var(--ops-ink);
+  font: var(--ops-w-normal) var(--ops-text-sm) / 1.3 var(--ops-font);
+  box-shadow: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-portal) textarea.inp {
+  height: auto;
+  min-height: 88px;
+  padding: 8px 10px;
+  line-height: var(--ops-leading);
+}
+
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .inp:focus,
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-toast, .ops-portal) .inp:focus-within {
+  outline: none;
+  border-color: var(--ops-mint);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .inp.err {
+  border-color: var(--ops-danger-line);
+  background: var(--ops-danger-soft);
+}
+
+.ops-app .search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--ops-control);
+  padding: 0 10px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius);
+  background: var(--ops-surface);
+  color: var(--ops-faint);
+  font-size: var(--ops-text-sm);
+  box-shadow: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.ops-app .search:focus-within {
+  border-color: var(--ops-mint);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+.ops-app .search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ops-ink);
+  font: inherit;
+}
+
+.ops-app .kbd {
+  flex: none;
+  padding: 1px 5px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius-xs);
+  color: var(--ops-faint);
+  font: var(--ops-w-normal) var(--ops-text-2xs) / 1.4 var(--ops-font);
+}
+
+/* ----- Nhãn ----- */
+:is(.app.ops-app, .ops-auth-wrap, .ops-dialog, .ops-portal) .lbl {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1.5 var(--ops-font);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* ----- Tiêu đề ----- */
+.app.ops-app .ptitle,
+.ops-app .ptitle {
+  font-size: var(--ops-text-2xl);
+  font-weight: var(--ops-w-strong);
+  line-height: var(--ops-leading-tight);
+  letter-spacing: var(--ops-tracking-tight);
+  color: var(--ops-ink);
+}
+
+.app.ops-app .sub-h,
+.ops-app .sub-h {
+  font-size: var(--ops-text-md);
+  font-weight: var(--ops-w-strong);
+  color: var(--ops-ink);
+}
+
+/* Thanh đầu trang cũ (.top): tiêu đề trái, action phải; nền theo trang. */
+.app.ops-app .top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+  height: auto;
+  padding: 16px var(--ops-page-pad, 32px);
+  border-bottom: 1px solid var(--ops-line);
+  background: var(--ops-surface);
+}
+
+/* ----- Tab cũ: .tabs > button|a, .on, .cnt ----- */
+.ops-app .tabs {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  border-bottom: 1px solid var(--ops-line);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.ops-app .tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.ops-app .tabs button,
+.ops-app .tabs a {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-sm) / 1 var(--ops-font);
+  box-shadow: none;
+  white-space: nowrap;
+  transition: color 0.14s, border-color 0.14s;
+}
+
+.ops-app .tabs button:hover,
+.ops-app .tabs a:hover {
+  color: var(--ops-ink);
+}
+
+.ops-app .tabs .on,
+.ops-app .tabs .on:hover {
+  border-bottom-color: var(--ops-accent);
+  color: var(--ops-accent);
+  font-weight: var(--ops-w-strong);
+}
+
+.ops-app .cnt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: var(--ops-radius-pill);
+  background: var(--ops-inset);
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-2xs) / 1 var(--ops-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.ops-app .tabs .on .cnt {
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+}
+
+.ops-app .cnt.danger {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+.ops-app .cnt.warn {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+.ops-app .cnt.ok {
+  background: var(--ops-ok-soft);
+  color: var(--ops-ok);
+}
+
+.ops-app .cnt.ink {
+  background: var(--ops-accent);
+  color: var(--ops-on-accent);
+}
+
+/* ----- Nhãn trạng thái cũ: .tag.* / .st-pill.* / .status ----- */
+:is(.app.ops-app, .ops-dialog, .ops-portal) .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+  min-height: 22px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: var(--ops-radius-pill);
+  background: var(--ops-off-soft);
+  color: var(--ops-off);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1 var(--ops-font);
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .tag.ok,
+:is(.app.ops-app, .ops-dialog, .ops-portal) .tag.mint {
+  background: var(--ops-ok-soft);
+  color: var(--ops-ok);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .tag.warn {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .tag.danger {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .tag.info {
+  background: var(--ops-info-soft);
+  color: var(--ops-info);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill,
+.ops-app .status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: var(--ops-radius-pill);
+  background: var(--ops-off-soft);
+  color: var(--ops-off);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1 var(--ops-font);
+  white-space: nowrap;
+}
+
+.ops-app .st-pill::before,
+.ops-app .status i {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentcolor;
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.ok,
+.ops-app .status.ok {
+  background: var(--ops-ok-soft);
+  color: var(--ops-ok);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.warn,
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.rev,
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.pend,
+.ops-app .status.warn,
+.ops-app .status.rev {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.danger,
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.exc,
+.ops-app .status.danger,
+.ops-app .status.exc {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.sup,
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill.info,
+.ops-app .status.sup,
+.ops-app .status.info {
+  background: var(--ops-info-soft);
+  color: var(--ops-info);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal) .st-pill:not(:disabled):hover {
+  filter: none;
+}
+
+/* Trạng thái bảng Orders: dùng nền nhạt thay vì nền đặc cho dịu mắt. */
+.ops-app .st-pill-solid {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: var(--ops-radius-pill);
+  background: var(--ops-off-soft);
+  color: var(--ops-off);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1 var(--ops-font);
+  box-shadow: none;
+}
+
+.ops-app .st-pill-solid::before {
+  display: none;
+}
+
+.ops-app .st-pill-solid.ok {
+  background: var(--ops-ok-soft);
+  color: var(--ops-ok);
+}
+
+.ops-app .st-pill-solid.warn,
+.ops-app .st-pill-solid.rev,
+.ops-app .st-pill-solid.pend {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+.ops-app .st-pill-solid.danger,
+.ops-app .st-pill-solid.exc {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+.ops-app .st-pill-solid.sup,
+.ops-app .st-pill-solid.info {
+  background: var(--ops-info-soft);
+  color: var(--ops-info);
+}
+
+.ops-app .st-pill-solid.off {
+  background: var(--ops-off-soft);
+  color: var(--ops-off);
+}
+
+.ops-app .st-pill-solid:not(:disabled):hover {
+  filter: none;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ----- Checkbox cũ: .cbx (button) ----- */
+.ops-app .cbx {
+  position: relative;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius-xs);
+  background: var(--ops-surface);
+  box-shadow: none;
+  transition: background-color 0.14s, border-color 0.14s;
+  vertical-align: middle;
+}
+
+.ops-app .cbx:hover:not(:disabled) {
+  border-color: var(--ops-accent);
+}
+
+.ops-app .cbx.on {
+  border-color: var(--ops-accent);
+  background: var(--ops-accent);
+  box-shadow: none;
+}
+
+.ops-app .cbx.on::after {
+  content: '';
+  position: absolute;
+  left: 4.5px;
+  top: 1.5px;
+  width: 4px;
+  height: 8px;
+  border: solid var(--ops-on-accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* ----- Bảng cũ: table.t / .t th / .t td ----- */
+.app.ops-app table.t,
+.ops-app table.t {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--ops-text-sm);
+}
+
+.app.ops-app .t th,
+.ops-app .t th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  height: 42px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--ops-line);
+  background: var(--ops-subtle);
+  color: var(--ops-faint);
+  font: var(--ops-w-medium) var(--ops-text-xs) / 1.2 var(--ops-font);
+  box-shadow: none;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.app.ops-app .t td,
+.ops-app .t td {
+  height: 56px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--ops-line);
+  vertical-align: middle;
+}
+
+.app.ops-app .t tbody tr:last-child td,
+.ops-app .t tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.app.ops-app .t tbody tr:hover td,
+.ops-app .t tbody tr:hover td {
+  background: var(--ops-subtle);
+}
+
+/* Trong bảng cũ, td.wrap vốn bị cắt chữ; nay cho xuống dòng. */
+.app.ops-app .t td.wrap,
+.ops-app .t td.wrap {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: none;
+}
+
+/* Ô ghi chú trong bảng: hiện viền khi rê chuột để biết sửa được. */
+.ops-app .note-inp {
+  width: 132px;
+  padding: 5px 8px;
+  border: 1px solid transparent;
+  border-radius: var(--ops-radius-sm);
+  background: transparent;
+  color: var(--ops-ink);
+  font-size: var(--ops-text-sm);
+  transition: border-color 0.14s, background-color 0.14s, box-shadow 0.14s;
+}
+
+.ops-app .note-inp:hover {
+  border-color: var(--ops-line-strong);
+  background: var(--ops-surface);
+}
+
+.ops-app .note-inp:focus {
+  outline: 0;
+  border-color: var(--ops-mint);
+  background: var(--ops-surface);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+/* ----- Khung .panel cũ ----- */
+.app.ops-app .panel,
+.ops-app .panel {
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  background: var(--ops-surface);
+  box-shadow: var(--ops-shadow-sm);
+}
+
+.app.ops-app .panel > .hd,
+.ops-app .panel > .hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  height: auto;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ops-line);
+}
+
+/* Danh sách đơn: bảng sát mép, bỏ viền thừa. */
+.ops-app .orders-panel {
+  border: 0;
+  border-top: 1px solid var(--ops-line);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.ops-app .orders-panel .ops-table-scroll {
+  max-height: none;
+  overflow: auto;
+  scrollbar-gutter: stable;
+  transition: opacity 0.16s;
+}
+
+/* ----- Thanh lọc / hàng công cụ ----- */
+.ops-app .ops-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.ops-app .ops-filter-bar .search {
+  flex: 1 1 240px;
+  min-width: 180px;
+  max-width: 360px;
+  width: auto;
+}
+
+.ops-app .ops-filter-bar .ops-filter-end {
+  margin-left: auto;
+}
+
+/* ----- Thanh chọn nhiều dòng ----- */
+/* ---------------------------------------------------------------------------
+   Chọn nhiều dòng
+   ------------------------------------------------------------------------- */
+/* Thanh chọn của bản candidate: nhãn + bỏ chọn + action, sát bảng. */
+.ops-app .ops-selection-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 52px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--ops-line);
+  color: var(--ops-muted);
+  font-size: var(--ops-text-sm);
+}
+
+.ops-app .ops-selection-bar strong {
+  margin-right: 4px;
+  color: var(--ops-ink);
+  font-weight: var(--ops-w-strong);
+}
+
+.ops-app .ops-selection-bar .btn {
+  height: var(--ops-control-sm);
+  padding: 0 10px;
+  font-size: var(--ops-text-xs);
+}
+
+.ops-app .bulk-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  background: var(--ops-surface);
+  box-shadow: var(--ops-shadow-sm);
+  font-size: var(--ops-text-sm);
+}
+
+.ops-app .bulk-bar strong {
+  margin-right: 4px;
+  font-weight: var(--ops-w-strong);
+}
+
+/* ----- Nhãn nhỏ gắn cạnh tiêu đề / chip kênh ----- */
+.ops-app .ops-channel-tag {
+  height: 22px;
+  min-height: 22px;
+  padding: 0 8px;
+  border-radius: var(--ops-radius-pill);
+  font-size: var(--ops-text-2xs);
+  font-weight: var(--ops-w-medium);
+}
+
+.ops-app .chip-sup {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--ops-radius-sm);
+  background: var(--ops-inset);
+  color: var(--ops-muted);
+  font-size: var(--ops-text-2xs);
+  font-weight: var(--ops-w-medium);
+}
+
+.ops-app .chip-v {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-sm);
+  background: var(--ops-surface);
+  color: var(--ops-muted);
+  font-size: var(--ops-text-2xs);
+  white-space: nowrap;
+}
+
+.ops-app .chip-miss {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: var(--ops-radius-sm);
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+  font-size: var(--ops-text-2xs);
+  font-weight: var(--ops-w-medium);
+}
+
+/* ----- Select (components/Select.tsx) trong Ops ----- */
+/* <select> native dùng trong Pagination và vài form cũ. */
+.ops-app select.inp,
+.ops-dialog select.inp {
+  padding-right: 30px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23667085' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 9px center;
+  cursor: pointer;
+}
+
+/* Select cũng nằm trong Modal/portal (`.ops-dialog`) và trang đăng nhập, nên scope
+   phải khớp với Input — nếu chỉ `.ops-app` thì trigger trong Modal rơi về 38px của
+   `index.css` và lệch hàng với Input 34px cạnh nó. */
+:is(.app.ops-app, .ops-dialog, .ops-portal, .ops-auth-wrap) .ui-select-trigger {
+  height: var(--ops-control);
+  padding: 0 10px;
+  border: 1px solid var(--ops-line-strong);
+  border-radius: var(--ops-radius);
+  background: var(--ops-surface);
+  color: var(--ops-ink);
+  font: var(--ops-w-normal) var(--ops-text-sm) / 1.3 var(--ops-font);
+  box-shadow: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal, .ops-auth-wrap) .ui-select-trigger:hover:not(:disabled) {
+  border-color: var(--ops-line-hover);
+  background: var(--ops-surface);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal, .ops-auth-wrap) .ui-select-trigger:active:not(:disabled) {
+  transform: none;
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal, .ops-auth-wrap) .ui-select-trigger.is-open,
+:is(.app.ops-app, .ops-dialog, .ops-portal, .ops-auth-wrap) .ui-select-trigger:focus-visible {
+  outline: 0;
+  border-color: var(--ops-mint);
+  box-shadow: 0 0 0 3px var(--ops-accent-ring);
+}
+
+:is(.app.ops-app, .ops-dialog, .ops-portal, .ops-auth-wrap) .ui-select-trigger.is-compact {
+  height: var(--ops-control-sm);
+  padding: 0 9px;
+  border-radius: var(--ops-radius-sm);
+  font-size: var(--ops-text-xs);
+}
+
+.ui-select-menu.is-ops {
+  padding: 4px;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  background: var(--ops-surface);
+  box-shadow: var(--ops-shadow-md);
+  font: var(--ops-w-normal) var(--ops-text-sm) / 1.4 var(--ops-font);
+  color: var(--ops-ink);
+}
+
+.ui-select-menu.is-ops .ui-select-opt {
+  padding: 8px 10px;
+  border-radius: var(--ops-radius-sm);
+  color: var(--ops-ink);
+  font-size: var(--ops-text-sm);
+}
+
+.ui-select-menu.is-ops .ui-select-opt.is-active,
+.ui-select-menu.is-ops .ui-select-opt:hover:not(:disabled) {
+  background: var(--ops-subtle);
+  transform: none;
+}
+
+.ui-select-menu.is-ops .ui-select-opt.is-selected {
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+  font-weight: var(--ops-w-medium);
+}
+
+.ops-pop-menu {
+  padding: 4px;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  background: var(--ops-surface);
+  box-shadow: var(--ops-shadow-md);
+  font: var(--ops-w-normal) var(--ops-text-sm) / 1.4 var(--ops-font);
+  color: var(--ops-ink);
+}
+
+.ops-pop-menu .ops-pop-menu-hd {
+  padding: 5px 10px 6px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid var(--ops-line);
+  color: var(--ops-faint);
+  font: var(--ops-w-medium) var(--ops-text-2xs) / 1.4 var(--ops-font);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.ops-pop-menu .ops-pop-menu-item {
+  padding: 8px 10px;
+  border-radius: var(--ops-radius-sm);
+  font-size: var(--ops-text-sm);
+  font-weight: var(--ops-w-normal);
+  color: var(--ops-ink);
+}
+
+.ops-pop-menu .ops-pop-menu-item:hover {
+  background: var(--ops-subtle);
+  color: var(--ops-ink);
+  transform: none;
+}
+
+.ops-pop-menu .ops-pop-menu-item.is-danger-item:hover {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+/* ----- Hộp thoại cũ (Modal trong components/ui.tsx) ----- */
+/* `.modal-bg` cũ khai báo z-index 80; Modal mới đã bọc trong `.ops-modal-bg`.
+   Chỉ nâng z-index cho trường hợp còn sót lớp cũ. */
+.ops-portal .modal-bg {
+  z-index: 100;
+}
+
+:is(.ops-dialog, .ops-portal) .shared-dialog,
+:is(.ops-dialog, .ops-portal) .modal {
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  background: var(--ops-surface);
+  box-shadow: var(--ops-shadow-lg);
+  color: var(--ops-ink);
+  overflow: hidden;
+}
+
+:is(.ops-dialog, .ops-portal) .shared-dialog-head {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--ops-line);
+  background: var(--ops-surface);
+}
+
+:is(.ops-dialog, .ops-portal) .shared-dialog-body {
+  padding: 20px;
+  max-height: calc(100vh - 220px);
+  overflow-y: auto;
+}
+
+:is(.ops-dialog, .ops-portal) .shared-dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 20px;
+  border-top: 1px solid var(--ops-line);
+  background: var(--ops-subtle);
+}
+
+/* ===========================================================================
+   Sidebar: nhóm có label nhỏ, item active nền nhạt + chỉ báo trái.
+   Sidebar Ops giữ nền sáng (không dùng navy như T-Ran) toàn bộ theo Threadrop.
+   =========================================================================== */
+.app.ops-app,
+.app.ops-app:has(.side:hover),
+.app.ops-app:has(.side:focus-within) {
+  grid-template-columns: var(--ops-sidebar-w) minmax(0, 1fr);
+  background: var(--ops-surface);
+  transition: none;
+}
+
+.app.ops-app .side {
+  width: 100%;
+  padding: 16px 12px 12px;
+  border-right: 1px solid var(--ops-line);
+  background: var(--ops-subtle);
+  overflow: hidden;
+}
+
+.app.ops-app .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 0 8px 20px;
+}
+
+.app.ops-app .brand-mark {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ops-radius-sm);
+  background: transparent;
+  box-shadow: none;
+}
+
+.ops-app .brand-copy {
+  flex: 1;
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+  color: var(--ops-ink);
+  font-size: var(--ops-text-lg);
+  font-weight: var(--ops-w-strong);
+  letter-spacing: var(--ops-tracking-tight);
+  white-space: nowrap;
+}
+
+.ops-app .brand-pill {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ops-faint);
+  font: var(--ops-w-normal) var(--ops-text-xs) / 1.2 var(--ops-font);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.ops-app .nav-group {
+  margin-bottom: 20px;
+}
+
+.ops-app .nav-group-label {
+  height: auto;
+  padding: 0 10px 6px;
+  color: var(--ops-faint);
+  font: var(--ops-w-medium) var(--ops-text-2xs) / 1.4 var(--ops-font);
+  text-transform: none;
+  letter-spacing: 0;
+  opacity: 1;
+  white-space: nowrap;
+}
+
+.ops-app .side-nav {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.app.ops-app .side-nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: auto;
+  min-height: 34px;
+  margin: 1px 0;
+  padding: 7px 10px;
+  border-radius: var(--ops-radius);
+  color: var(--ops-muted);
+  font-size: var(--ops-text-sm);
+  font-weight: var(--ops-w-medium);
+  white-space: nowrap;
+  transition: background-color 0.12s, color 0.12s;
+}
+
+.app.ops-app .side-nav a:hover {
+  background: var(--ops-inset);
+  color: var(--ops-ink);
+}
+
+/* Mục đang chọn: nền nhạt + thanh chỉ báo trái màu teal. */
+.app.ops-app .side-nav a.on,
+.app.ops-app .side-nav a.on:hover {
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+  font-weight: var(--ops-w-strong);
+  box-shadow: inset 2px 0 0 var(--ops-accent);
+}
+
+.ops-app .nav-icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: currentcolor;
+}
+
+.ops-app .nav-label {
+  flex: 1;
+  min-width: 0;
+  opacity: 1;
+  transform: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  pointer-events: auto;
+}
+
+.ops-app .nav-badge {
+  flex: none;
+  min-width: 20px;
+  padding: 1px 6px;
+  border: 0;
+  border-radius: var(--ops-radius-pill);
+  background: var(--ops-inset);
+  color: var(--ops-muted);
+  font: var(--ops-w-medium) var(--ops-text-2xs) / 1.5 var(--ops-font);
+  text-align: center;
+  opacity: 1;
+  transition: none;
+}
+
+.ops-app .nav-badge.danger {
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+.ops-app .nav-badge.warn {
+  background: var(--ops-warn-soft);
+  color: var(--ops-warn);
+}
+
+.ops-app .nav-badge.ok {
+  background: var(--ops-ok-soft);
+  color: var(--ops-ok);
+}
+
+/* Khối tài khoản cuối sidebar */
+.app.ops-app .who,
+.app.ops-app .side:hover .who,
+.app.ops-app .side:focus-within .who {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 8px 0;
+  border: 0;
+  border-top: 1px solid var(--ops-line);
+  border-radius: 0;
+  background: transparent;
+}
+
+.ops-app .who-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ops-app .who-avatar {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: var(--ops-radius-sm);
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+  font-size: var(--ops-text-sm);
+  font-weight: var(--ops-w-strong);
+  box-shadow: none;
+}
+
+.ops-app .who-dot {
+  display: none;
+}
+
+.ops-app .who-copy {
+  flex: 1;
+  min-width: 0;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.ops-app .who-name {
+  color: var(--ops-ink);
+  font-size: var(--ops-text-sm);
+  font-weight: var(--ops-w-strong);
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.ops-app .who-role {
+  display: inline-block;
+  margin-top: 2px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ops-faint);
+  font-size: var(--ops-text-2xs);
+  font-weight: var(--ops-w-normal);
+}
+
+.ops-app .who-actions,
+.app.ops-app .side:hover .who-actions,
+.app.ops-app .side:focus-within .who-actions {
+  opacity: 1;
+  max-height: none;
+  overflow: visible;
+  pointer-events: auto;
+  display: flex;
+  gap: 4px;
+}
+
+.app.ops-app .who-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: var(--ops-control-sm);
+  padding: 0 8px;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-sm);
+  background: var(--ops-surface);
+  color: var(--ops-muted);
+  font-size: var(--ops-text-2xs);
+  font-weight: var(--ops-w-medium);
+  white-space: nowrap;
+  transition: background-color 0.14s, border-color 0.14s, color 0.14s;
+}
+
+.app.ops-app .who-btn:hover {
+  border-color: var(--ops-accent-line);
+  background: var(--ops-accent-soft);
+  color: var(--ops-accent);
+}
+
+.app.ops-app .who-btn.is-logout:hover {
+  border-color: var(--ops-danger-line);
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+}
+
+/* Khung nội dung: bỏ xs để bảng rộng không đẩy layout. */
+.app.ops-app .main {
+  min-width: 0;
+  width: 100%;
+  background: var(--ops-surface);
+}
+
+.app.ops-app .page {
+  max-width: none;
+  width: 100%;
+  padding: 28px var(--ops-page-pad, 32px) 56px;
+}
+
+/* ---------------------------------------------------------------------------
+   Remaining Ops pages share the same spacing and surfaces as the foundation.
+   Layout-specific selectors only; all visual values come from Ops tokens.
+   ------------------------------------------------------------------------- */
+.ops-list-toolbar {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ops-control-gap);
+  min-height: 48px;
+  padding: var(--ops-space-3, 12px) var(--ops-space-4, 16px);
+  color: var(--ops-muted);
+  font-size: var(--ops-text-sm);
+}
+.app.ops-app .ops-pagination { padding: 12px 16px; flex: none; }
+.app.ops-app .ops-table td { white-space: normal; overflow-wrap: normal; }
+.app.ops-app .ops-table td.ops-cell-wrap { overflow-wrap: anywhere; }
+
+.app.ops-app .ops-table :is(th, td).num { text-align: right; }
+.app.ops-app .ops-table .ops-code-link { white-space: nowrap; }
+.app.ops-app .ops-filter-bar > .ops-input, .app.ops-app .ops-filter-bar .ops-btn { min-height: var(--ops-control); }
+.app.ops-app .ops-filter-bar input[type='date'] { height: var(--ops-control) !important; }
+.app.ops-app :is(.page, .od-container) > .ops-page-head { padding: 0; }
+.app.ops-app .ops-page-head { flex: none; padding: 24px var(--ops-page-pad) 0; }
+.app.ops-app .pe-wrap { max-width: var(--ops-page-max); margin-inline: auto; padding: 0 var(--ops-page-pad) 56px; }
+.app.ops-app .pe-wrap > .ops-page-head { padding-inline: 0; margin-bottom: 24px; }
+.app.ops-app .inbox-page {
+  --inbox-ink: var(--ops-ink);
+  --inbox-muted: var(--ops-muted);
+  --inbox-jade: var(--ops-accent);
+  --inbox-border: var(--ops-line);
+  padding: 0;
+  background: var(--ops-surface);
+}
+.app.ops-app .inbox-workspace { margin: 0 var(--ops-page-pad) 24px; border-radius: var(--ops-radius-lg); box-shadow: none; grid-template-columns: minmax(320px, 30%) minmax(0, 1fr); }
+.app.ops-app .inbox-sidebar { background: var(--ops-surface); }
+/* Keep real counts on one row when they fit; wrap whole tabs as counts grow. */
+.app.ops-app .inbox-sidebar > .ops-tabs { flex: none; flex-wrap: wrap; margin: 0 16px; gap: 0 var(--ops-space-2, 8px); }
+.app.ops-app .inbox-sidebar > .ops-input { flex: none; width: auto; margin: 12px 16px 0; }
+.app.ops-app .ops-inbox-pick { display: flex; align-items: center; gap: 8px; padding-left: 8px; }
+.app.ops-app .ops-inbox-pick > .ops-checkbox { flex: none; }
+.app.ops-app .ops-inbox-pick > .inbox-list-item { min-width: 0; flex: 1; }
+.app.ops-app .inbox-list-copy > * { white-space: normal; overflow-wrap: anywhere; }
+.app.ops-app .inbox-list-copy strong { font-weight: var(--ops-w-strong); }
+.app.ops-app .inbox-workspace { height: calc(100dvh - 150px); }
+.app.ops-app .ex-shell > .ops-page-head { padding-bottom: 20px; }
+.app.ops-app .ex-group-title { text-transform: none; letter-spacing: 0; }
+.app.ops-app .ex-card { background: var(--ops-subtle); }
+.app.ops-app .ex-it-prop-title { white-space: normal; overflow-wrap: anywhere; }
+.app.ops-app .reports {
+  --reports-ink: var(--ops-ink);
+  --reports-muted: var(--ops-muted);
+  --reports-border: var(--ops-line);
+  --reports-jade: var(--ops-accent);
+  --reports-gap: 20px;
+  background: var(--ops-surface);
+}
+.app.ops-app .reports-content { width: 100%; max-width: var(--ops-page-max); padding: 28px var(--ops-page-pad) 56px; }
+.app.ops-app .reports-card { border-radius: var(--ops-radius-lg); box-shadow: none; }
+.app.ops-app .reports [class*="reports-tone-"] { --reports-accent: var(--ops-accent); --reports-icon-bg: var(--ops-accent-soft); }
+.app.ops-app .reports-icon { display: none; }
+.app.ops-app .reports-kpi h2 { font-weight: var(--ops-w-medium); font-size: var(--ops-text-sm); }
+.app.ops-app .reports-card-heading h2 { font-weight: var(--ops-w-strong); }
+.app.ops-app .ops-banner-card { grid-template-columns: 28px 160px minmax(0, 1fr) max-content !important; }
+@media (min-width: 1800px) {
+  .app.ops-app .main > .page-appear > .ops-page-head,
+  .app.ops-app .reports > .ops-page-head { max-width: var(--ops-page-max); margin-inline: auto; }
+}
+@media (max-width: 900px) {
+  .app.ops-app .inbox-workspace { grid-template-columns: 1fr; height: auto; }
+  .app.ops-app .inbox-list { max-height: 420px; }
+  .app.ops-app .inbox-conversation { min-height: 520px; }
+}
+@media (max-width: 600px) {
+  .app.ops-app .ops-banner-card { grid-template-columns: 28px minmax(0, 1fr) !important; }
+  .app.ops-app .ops-banner-card > :nth-child(3), .app.ops-app .ops-banner-card > :nth-child(4) { grid-column: 1 / -1; }
+  .app.ops-app .ops-banner-card .row { flex-wrap: wrap; }
+  .app.ops-app .ops-product-editor .pe-vt tr { display: table-row; }
+  .app.ops-app .ops-product-editor .pe-vt tr > :is(td, th) { width: auto; }
+}
+
+/* ---------------------------------------------------------------------------
+   Login
+   ------------------------------------------------------------------------- */
+.ops-auth-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--ops-subtle);
+}
+
+.ops-auth-wrap .ops-auth-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: min(400px, 100%);
+  padding: 32px;
+  border: 1px solid var(--ops-line);
+  border-radius: var(--ops-radius-lg);
+  background: var(--ops-surface);
+  box-shadow: var(--ops-shadow-sm);
+}
+
+.ops-auth-wrap .ops-auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+}
+
+.ops-auth-wrap .ops-auth-mark {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--ops-radius-sm);
+  object-fit: contain;
+}
+
+.ops-auth-wrap .ops-auth-title {
+  color: var(--ops-ink);
+  font-size: var(--ops-text-lg);
+  font-weight: var(--ops-w-strong);
+  line-height: var(--ops-leading-tight);
+  letter-spacing: var(--ops-tracking-tight);
+}
+
+.ops-auth-wrap .ops-auth-sub {
+  margin-top: 2px;
+  color: var(--ops-faint);
+  font-size: var(--ops-text-xs);
+}
+
+.ops-auth-wrap .inp {
+  width: 100%;
+  height: var(--ops-control-lg);
+}
+
+.ops-auth-wrap .btn.pri {
+  width: 100%;
+}
+
+.ops-auth-wrap .err-msg {
+  padding: 10px 12px;
+  border: 1px solid var(--ops-danger-line);
+  border-radius: var(--ops-radius);
+  background: var(--ops-danger-soft);
+  color: var(--ops-danger);
+  font-size: var(--ops-text-sm);
+}
+
+/* ---------------------------------------------------------------------------
+   Co giãn
+   ------------------------------------------------------------------------- */
+@media (min-width: 1800px) {
+  .app.ops-app .page {
+    max-width: var(--ops-page-max);
+    /* Căn giữa khung nội dung để màn rất rộng không lệch hẳn về trái. */
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Widen every shared content container without changing normal-screen spacing. */
+@media (min-width: 1920px) {
+  .app.ops-app { --ops-page-max: 2200px; }
+}
+
+@media (min-width: 2400px) {
+  .app.ops-app { --ops-page-max: none; }
+}
+
+@media (max-width: 1200px) {
+  .app.ops-app .page {
+    padding-top: 24px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  /* Legacy rail (index.css:1022) giữ grid 68px + rail icon và bung ra khi hover/focus.
+     Ở đây chỉ đảm bảo rail THU GỌN không còn giữ chỗ cho chữ (trước đây nhãn chỉ
+     `opacity: 0` nên vẫn chiếm bề rộng → nav 40px mà scrollWidth 1098px, chữ lộ và
+     bị cắt). Không đổi sang top bar: đó là việc của task Layout. */
+  .ops-app .brand {
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .ops-app .brand-copy,
+  .ops-app .nav-label,
+  .ops-app .nav-badge,
+  .ops-app .nav-group-label,
+  .ops-app .who-copy {
+    display: none;
+  }
+
+  .ops-app .side-nav a {
+    justify-content: center;
+    gap: 0;
+    padding: 7px 0;
+  }
+
+  .ops-app .who-head {
+    justify-content: center;
+  }
+
+  /* Rail 44px không chứa nổi hai nút tài khoản: ẩn khi thu gọn, hiện khi bung. */
+  .ops-app .who-actions {
+    display: none;
+  }
+
+  .ops-app .side:hover .who-actions,
+  .ops-app .side:focus-within .who-actions {
+    display: flex;
+  }
+
+  /* Rail bung ra (hover/focus) thì trả lại nhãn như hành vi gốc. */
+  .ops-app .side:hover .brand-copy,
+  .ops-app .side:focus-within .brand-copy,
+  .ops-app .side:hover .nav-group-label,
+  .ops-app .side:focus-within .nav-group-label {
+    display: block;
+  }
+
+  .ops-app .side:hover .nav-label,
+  .ops-app .side:focus-within .nav-label {
+    display: block;
+    white-space: nowrap;
+  }
+
+  .ops-app .side:hover .nav-badge,
+  .ops-app .side:focus-within .nav-badge {
+    display: inline-block;
+  }
+
+  .ops-app .side:hover .who-copy,
+  .ops-app .side:focus-within .who-copy {
+    display: block;
+  }
+
+  .ops-app .side:hover .side-nav a,
+  .ops-app .side:focus-within .side-nav a {
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 7px 10px;
+  }
+
+  .ops-page-head {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 720px) {
+  .ops-page {
+    padding-top: 20px;
+    padding-bottom: 40px;
+    gap: 16px;
+  }
+
+  .ops-page-title {
+    font-size: var(--ops-text-xl);
+  }
+
+  .ops-modal-bg {
+    padding: 12px;
+  }
+
+  .ops-pagination {
+    justify-content: flex-start;
+  }
+
+  .ops-toast-stack {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    width: auto;
+  }
+}

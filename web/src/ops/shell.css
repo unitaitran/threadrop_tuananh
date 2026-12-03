@@ -1,0 +1,63 @@
+/* Shell/login layout only. Controls and tokens stay owned by ./ui + design-system.css. */
+.ops-app .ops-nav-count {
+  flex: none;
+}
+
+.ops-app .who-actions > .ops-btn {
+  flex: 1;
+}
+
+@media (max-width: 900px) {
+  .ops-app .ops-nav-count {
+    display: none;
+  }
+
+  .ops-app .side:hover .ops-nav-count,
+  .ops-app .side:focus-within .ops-nav-count {
+    display: inline-flex;
+  }
+}
+.ops-auth-wrap {
+  min-height: 100dvh;
+}
+
+.ops-auth-wrap .ops-auth-title {
+  margin: 0;
+}
+
+.ops-auth-wrap .ops-auth-sub {
+  margin-bottom: 0;
+}
+
+.ops-auth-invite {
+  display: grid;
+  gap: var(--ops-space-3);
+  margin: 0;
+  font-size: var(--ops-text-sm);
+}
+
+.ops-auth-invite > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--ops-space-2);
+}
+
+.ops-auth-invite dt {
+  color: var(--ops-faint);
+}
+
+.ops-auth-invite dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.ops-auth-back {
+  color: var(--ops-accent);
+  font-size: var(--ops-text-sm);
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

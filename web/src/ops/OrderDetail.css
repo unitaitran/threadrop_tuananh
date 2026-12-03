@@ -1,0 +1,48 @@
+/* Page-specific composition; all surfaces and type come from Ops tokens.
+   Khung .page chuẩn (max-width 1680 + padding 28/32/56) do design-system.css quy định —
+   ở đây KHÔNG tự đặt lại padding hay bỏ max-width, để Orders/OrderDetail cùng một
+   khung với Products/Reports/Shipments/Settings. */
+.app.ops-app .page.od-container { width: 100%; }
+.od-back { align-self: flex-start; margin-bottom: var(--ops-space-4, 16px); }
+.od-page { min-width: 0; font-size: var(--ops-text-base, 14px); }
+.ops-app .od-page .panel { box-shadow: none; border: 0; background: var(--ops-surface); border-radius: var(--ops-radius-lg); }
+.od-page .od-hero { padding: var(--ops-space-6, 24px); }
+.od-page .ops-page-head { margin: 0; }
+.od-heading { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ops-space-2, 8px); }
+.od-heading > .ops-badge { font-size: var(--ops-text-xs, 12px); letter-spacing: normal; }
+.od-hero-summary { margin-top: var(--ops-space-3, 12px); color: var(--ops-muted); }
+.od-hero-summary strong { font-weight: 600; color: var(--ops-ink); }
+.od-hero-sub { display: flex; flex-wrap: wrap; gap: var(--ops-space-2, 8px); margin-top: var(--ops-space-2, 8px); color: var(--ops-muted); font-size: var(--ops-text-sm, 13px); }
+.od-actions { justify-content: flex-end; }
+.od-page .od-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr); gap: var(--ops-space-6, 24px); align-items: start; margin-top: var(--ops-space-6, 24px); }
+.od-page .od-stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ops-space-6, 24px); min-width: 0; }
+.od-page .hd { padding: var(--ops-space-5, 20px) var(--ops-space-6, 24px); gap: var(--ops-space-3, 12px); flex-wrap: wrap; border-bottom: 0; }
+.od-page .od-section { padding: var(--ops-space-4, 16px) var(--ops-space-6, 24px); }
+.od-page .kv { grid-template-columns: minmax(84px, 1fr) minmax(0, 2fr); gap: var(--ops-space-3, 12px) var(--ops-space-4, 16px); }
+.od-page dt { color: var(--ops-faint); font-size: var(--ops-text-xs, 12px); }
+.od-page dd { overflow-wrap: anywhere; color: var(--ops-ink); font-weight: 500; }
+.od-page .od-table { max-height: 400px; overflow: auto; }
+.od-page .od-table table { min-width: 640px; }
+.od-page .od-table td:first-child { min-width: 160px; white-space: normal; overflow-wrap: anywhere; }
+.od-page .ops-tabs { padding-inline: var(--ops-space-6, 24px); }
+.od-stepper { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--ops-space-4, 16px); padding-top: var(--ops-space-6, 24px); margin-top: var(--ops-space-6, 24px); border-top: 1px solid var(--ops-line); }
+.od-step { display: flex; align-items: flex-start; gap: var(--ops-space-2, 8px); min-width: 0; }
+.od-step-dot { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex: none; border-radius: var(--ops-radius-pill); background: var(--ops-inset); color: var(--ops-muted); font-size: var(--ops-text-xs, 12px); }
+.od-step.done .od-step-dot, .od-step.active .od-step-dot { background: var(--ops-accent-soft); color: var(--ops-accent); }
+.od-step.warn .od-step-dot { background: var(--ops-warn-soft); color: var(--ops-warn); }
+.od-tl { position: relative; display: grid; gap: var(--ops-space-5, 20px); padding-left: var(--ops-space-5, 20px); }
+.od-tl::before { content: ''; position: absolute; left: 4px; top: 8px; bottom: 8px; width: 1px; background: var(--ops-line); }
+.od-tl-item { position: relative; }
+.od-tl-dot { position: absolute; left: -20px; top: 6px; width: 9px; height: 9px; border-radius: var(--ops-radius-pill); background: var(--ops-accent); }
+.od-mail { border-bottom: 1px solid var(--ops-line); }
+.od-mail-hd { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--ops-space-3, 12px); width: 100%; padding: var(--ops-space-4, 16px) 0; border: 0; background: transparent; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
+.od-mail-body { padding-block: var(--ops-space-4, 16px); white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+.od-page pre { font-family: inherit; white-space: pre-wrap; overflow-wrap: anywhere; font-size: var(--ops-text-xs, 12px); }
+@media (max-width: 1100px) { .od-page .od-grid { grid-template-columns: minmax(0, 1fr); } .od-page aside.od-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .od-page .od-hero, .od-page .hd, .od-page .od-section { padding: var(--ops-space-4, 16px); }
+  .od-page .od-grid, .od-page aside.od-stack { grid-template-columns: minmax(0, 1fr); }
+  .od-stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .od-page .ops-page-actions, .od-actions { width: 100%; justify-content: flex-start; }
+  .od-page .kv { grid-template-columns: 84px minmax(0, 1fr); }
+}

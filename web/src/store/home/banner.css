@@ -1,0 +1,22 @@
+/* Admin-managed covers keep their original color and use a proportional cover crop. */
+.tr-config-hero { margin-top: clamp(44px, 6vw, 100px); min-height: clamp(460px, 36vw, 720px); }
+.tr-config-hero .tr-hero-photo { width: 100%; filter: none; object-position: center; }
+.tr-config-hero .tr-hero-copy { width: min(62%, 1000px); padding-bottom: 90px; }
+.tr-config-hero h2 { max-width: none; font-size: clamp(48px, 6vw, 120px); line-height: 1.05; white-space: pre-line; overflow-wrap: anywhere; }
+.tr-config-hero .tr-hero-note { white-space: pre-line; }
+.tr-config-hero .tr-hero-copy > .tr-kicker { margin-top: 18px; }
+.tr-banner-controls { position: absolute; bottom: 22px; left: var(--tr-pad); display: flex; align-items: center; gap: 4px; }
+.tr-banner-dot { width: 44px; height: 44px; display: grid; place-items: center; background: transparent; border: 0; cursor: pointer; }
+.tr-banner-dot span { width: 7px; height: 7px; border-radius: 50%; background: #ffffff60; }
+.tr-banner-dot[aria-current] span { background: #fff; }
+.tr-banner-pause { border: 0; background: transparent; padding: 10px; cursor: pointer; font-size: 12px !important; }
+.tr-collection-nav { flex-wrap: wrap; }
+@media (min-width: 601px) {
+  .tr-config-hero .tr-banner-mobile-only { display: none; }
+}
+@media (max-width: 600px) {
+  .tr-config-hero { min-height: 460px; }
+  .tr-config-hero .tr-hero-copy { width: 100%; padding: 170px var(--tr-pad) 80px; }
+  .tr-config-hero .tr-hero-shade { background: linear-gradient(0deg, #080808f5, #08080840 80%); }
+  .tr-config-hero .tr-hero-note { font-size: 16px; max-width: 34ch; }
+}

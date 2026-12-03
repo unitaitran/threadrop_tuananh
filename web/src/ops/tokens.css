@@ -1,0 +1,183 @@
+/* ===========================================================================
+   Ops design tokens — hình khối + typography lấy từ T-Ran AI, bảng màu giữ nguyên
+   của Threadrop (teal/xanh lá, nền sáng). Chỉ áp trong phạm vi Ops: storefront
+   không bị ảnh hưởng vì mọi biến nằm trong selector scope bên dưới.
+
+   Nguồn tham chiếu: D:/3d_hermes_bot/web/src/styles/tokens.css (radius, shadow,
+   type scale, control height) và src/app/shell.css (sidebar, page header).
+
+   Quy ước tên:
+     --ops-<nhóm>-<bậc>   hình khối / typography / spacing / lớp z
+     --ops-<vai trò>      màu theo vai trò (accent, ink, line, ok, warn…)
+
+   Không file nào trong src/ops được ghi mã màu trực tiếp — chỉ dùng biến ở đây.
+   =========================================================================== */
+
+/* Không dùng `@theme` ở đây: file này import bằng JS (không qua pipeline Tailwind
+   của index.css) nên lightningcss coi `@theme` là at-rule lạ và cảnh báo lúc build.
+   Mọi giá trị dưới đây là CSS variable thuần — primitive đọc trực tiếp, không cần
+   utility class sinh ra từ theme. */
+
+/* ---------- Phạm vi Ops ---------- */
+/* Portal của Modal/Toast/Select nằm ngoài .ops-app nên phải liệt kê ở đây. */
+.ops-app,
+.ops-auth-wrap,
+.ops-dialog,
+.ops-toast,
+.ops-portal,
+.ui-select-menu.is-ops,
+.ops-pop-menu {
+  /* ----- Chữ ----- */
+  --ops-font: 'Inter', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  /* Ghi đè bí danh của storefront để mọi utility font-* bên trong Ops dùng Inter. */
+  --font-sans: var(--ops-font);
+  --font-disp: var(--ops-font);
+  --font-mono: var(--ops-font);
+
+  --ops-text-2xs: 11px;
+  --ops-text-xs: 12px;
+  --ops-text-sm: 13px;
+  --ops-text-base: 14px;
+  --ops-text-md: 14.5px;
+  --ops-text-lg: 16px;
+  --ops-text-xl: 19px;
+  --ops-text-2xl: 22px;
+  --ops-text-3xl: 28px;
+
+  --ops-w-normal: 400;
+  --ops-w-medium: 500;
+  --ops-w-strong: 600;
+  --ops-w-bold: 650;
+
+  --ops-leading: 1.5;
+  --ops-leading-tight: 1.35;
+  --ops-leading-snug: 1.25;
+  --ops-tracking-tight: -0.02em;
+
+  /* ----- Bo góc ----- */
+  --ops-radius-xs: 4px;
+  --ops-radius-sm: 6px;
+  --ops-radius: 8px;
+  --ops-radius-md: 8px;
+  --ops-radius-lg: 14px;
+  --ops-radius-pill: 999px;
+
+  /* ----- Spacing scale (bậc 4px) ----- */
+  --ops-space-1: 4px;
+  --ops-space-2: 8px;
+  --ops-space-3: 12px;
+  --ops-space-4: 16px;
+  --ops-space-5: 20px;
+  --ops-space-6: 24px;
+  --ops-space-8: 32px;
+  --ops-space-10: 40px;
+  --ops-space-12: 48px;
+  --ops-gap: var(--ops-space-3);
+
+  /* ----- Bóng đổ ----- */
+  --ops-shadow-sm: 0 1px 1px rgb(16 40 32 / 4%), 0 2px 6px rgb(16 40 32 / 5%);
+  --ops-shadow-md: 0 2px 4px rgb(16 40 32 / 5%), 0 12px 28px rgb(16 40 32 / 10%);
+  --ops-shadow-lg: 0 30px 60px -12px rgb(50 50 93 / 25%), 0 18px 36px -18px rgb(0 0 0 / 30%);
+
+  /* ----- Chiều cao control (T-Ran: 26/32/34 → Ops dùng 30/34/38) ----- */
+  --ops-control-sm: 30px;
+  --ops-control: 34px;
+  --ops-control-lg: 38px;
+  --ops-control-gap: 8px;
+
+  /* ----- Bề mặt & chữ (giữ bảng màu Threadrop) ----- */
+  --ops-surface: #ffffff;
+  --ops-subtle: #f6faf8;   /* hover dòng, nền khối phụ */
+  --ops-inset: #eef4f2;    /* nền chip trung tính */
+  --ops-ink: #182230;
+  --ops-muted: #475467;
+  --ops-faint: #667085;
+  --ops-line: #e2e9e6;
+  --ops-line-strong: #cdd7d3;
+
+  /* ----- Nhấn: teal của Threadrop ----- */
+  --ops-accent: #0f7a5e;
+  --ops-accent-hover: #0b614b;
+  --ops-accent-soft: #e8f8f2;
+  --ops-accent-line: #a7e3ce;
+  --ops-accent-ring: rgb(63 191 156 / 18%);
+  --ops-on-accent: #ffffff;
+  --ops-mint: #3fbf9c;
+
+  /* ----- Trạng thái: nền nhạt + chữ đậm cùng tông ----- */
+  --ops-ok: #0f7a5e;
+  --ops-ok-soft: #e8f8f2;
+  --ops-warn: #92400e;
+  --ops-warn-soft: #fef3c7;
+  --ops-warn-line: #fcd34d;
+  --ops-danger: #b91c1c;
+  --ops-danger-soft: #fef2f2;
+  --ops-danger-line: #fecaca;
+  --ops-danger-hover-line: #fca5a5;
+  --ops-danger-solid: #dc2626;
+  --ops-line-hover: #b4c4be;
+  --ops-accent-soft-hover: #ddf3ea;
+  --ops-info: #1d4ed8;
+  --ops-info-soft: #eff6ff;
+  --ops-off: #475467;
+  --ops-off-soft: #f2f4f7;
+  --ops-off-line: #e4e7ec;
+
+  /* ----- Lớp phủ ----- */
+  --ops-overlay: rgb(15 23 42 / 44%);
+
+  /* ----- Lớp z (khớp index.css: select 140, toast 150) ----- */
+  --ops-z-chrome: 40;
+  --ops-z-panel: 60;
+  --ops-z-menu: 140;
+  --ops-z-modal: 100;
+  --ops-z-toast: 150;
+
+  /* ----- Khung trang ----- */
+  --ops-page-max: 1680px;
+  --ops-page-pad: 32px;
+  --ops-sidebar-w: 240px;
+
+  /* Vùng cuộn của bảng dài: chừa chỗ cho header trang + phân trang dưới bảng. */
+  --ops-table-max: calc(100vh - 300px);
+
+  font-family: var(--ops-font);
+  font-size: var(--ops-text-base);
+  line-height: var(--ops-leading);
+  color: var(--ops-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (max-width: 1300px) {
+  .ops-app,
+  .ops-auth-wrap,
+  .ops-dialog,
+  .ops-toast,
+  .ops-portal {
+    --ops-page-pad: 24px;
+  }
+}
+
+@media (max-width: 720px) {
+  .ops-app,
+  .ops-auth-wrap,
+  .ops-dialog,
+  .ops-toast,
+  .ops-portal {
+    --ops-page-pad: 16px;
+  }
+}
+
+/* Số liệu thẳng cột trong bảng và thống kê. */
+.ops-app,
+.ops-dialog,
+.ops-portal {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ops-line-strong) transparent;
+}
+
+.ops-num,
+.ops-tabular {
+  font-variant-numeric: tabular-nums;
+}

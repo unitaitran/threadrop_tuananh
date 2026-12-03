@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Threadrop.Api</RootNamespace>
+    <!-- Máy dev chỉ có ASP.NET Core runtime 10: cho phép chạy trên major cao hơn nếu thiếu runtime 8 -->
+    <RollForward>Major</RollForward>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <UserSecretsId>threadrop-api-dev</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Threadrop.Api.Tests" />
+    <EmbeddedResource Include="../data/catalog-policy.json" LogicalName="Threadrop.CatalogPolicy" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.S3" Version="3.7.511.8" />
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    <PackageReference Include="MailKit" Version="5.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.11" />
+    <!-- Pin the native engine independently: CVE-2025-6965 requires SQLite >= 3.50.2.
+         Keep the EF8/SQLitePCLRaw provider; verify the loaded engine in SqliteNativeSecurityTests. -->
+    <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="3.53.3" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.11" />
+    <PackageReference Include="Stripe.net" Version="53.2.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+</Project>

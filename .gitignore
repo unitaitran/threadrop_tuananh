@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.production
+infra/inference/adapters/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (never commit large data); approved portable Drop 01 inputs only
+/data/*
+!/data/drop01/
+/data/drop01/*
+!/data/drop01/designs.csv
+!/data/drop01/collections.csv
+!/data/drop01/designs_final_1.csv
+!/data/drop01/mockups.zip
+!/data/drop01/README-vi.md
+!/data/seed/
+!/data/seed/threadrop-catalog-r2.sql
+!/data/seed/rewrite-image-urls-r2.sql
+!/data/r2-assets-manifest.json
+*.db
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Docker
+docker-compose.override.yml
+
+# Node (frontend)
+node_modules/
+.next/
+out/
+.nuxt/
+
+# Build
+*.pyc
+*.pyo
+
+# AI logs — tracked structure, ignored content
+.ai-log/*.jsonl
+.ai-log/archive/
+
+# ================= Threadrop =================
+node_modules/
+api/bin/
+api/obj/
+api/bin-check*/
+api.Tests/bin/
+api.Tests/obj/
+TestResults/
+api/wwwroot/uploads/*
+!api/wwwroot/uploads/.gitkeep
+web/dist/
+wireframe/_shots/
+
+eval/.secrets/
+eval/.work/
+eval/exception_data/replay/bin/
+eval/exception_data/replay/obj/
+
+# Audit evidence: bản snapshot trùng lặp và file nén nặng — không commit
+audit/final-regression-evidence/
+audit/**/bin/
+audit/**/obj/
+audit/**/*.zip
+audit/**/*.tar.gz
+
+audit/

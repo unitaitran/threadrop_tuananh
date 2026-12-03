@@ -1,0 +1,2966 @@
+[
+  {
+    "slug": "rootbound-lantern",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "rootbound-lantern_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 268464,
+    "sha256": "1e079a06c56f482b28fa477902ed9b7efab8f7bdff8f608139f8af83317f63e5",
+    "before_sha256": "e1d692e8069e3fa6c5f9aa2d6bc86bc02451e506ce41e52c6e9cc655d2c22a92",
+    "artwork_sha256": "2d90ad87feb117a2bcfcaea52232c98989bfedd01ff2edf09f6d084e3f451f13",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      610,
+      1051,
+      1280
+    ],
+    "uniform_scale": 0.26001040041601664,
+    "resize_size": [
+      500,
+      670
+    ],
+    "source_ink_size": [
+      1923,
+      2575
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "rootbound-lantern",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "rootbound-lantern_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 211013,
+    "sha256": "86971071222d7c628cc34bc05fe96560d6a664bbd95bc5c5aad994668f2d2a29",
+    "before_sha256": "a654f2d6746edb3e2f2f9981198832771ce62d7d617f7762381b8d7b82fd43d7",
+    "artwork_sha256": "2d90ad87feb117a2bcfcaea52232c98989bfedd01ff2edf09f6d084e3f451f13",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      610,
+      1052,
+      1280
+    ],
+    "uniform_scale": 0.26001040041601664,
+    "resize_size": [
+      500,
+      670
+    ],
+    "source_ink_size": [
+      1923,
+      2575
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "moss-hourglass",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "moss-hourglass_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 265330,
+    "sha256": "2dfd9f1d15aacb488a3c2d39b689f65e04d90ce7aa2f5d7ea2b60f2718a1fbbe",
+    "before_sha256": "508ede1549328b3834a224e9d84c87e165384c5339ee3e33c2b10413aa9ac348",
+    "artwork_sha256": "e85f080f303b1ae08e18b0becc43faab364c6890b965c70537f5f2d3c8cbcabc",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      610,
+      1049,
+      1182
+    ],
+    "uniform_scale": 0.24473813020068527,
+    "resize_size": [
+      500,
+      571
+    ],
+    "source_ink_size": [
+      2043,
+      2334
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5670454545454545,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "moss-hourglass",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "moss-hourglass_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 205781,
+    "sha256": "7ac2ba4d6758a54bb8f11d8a7b35bcd097f2d0448a3683460e2d5ee70c714466",
+    "before_sha256": "4d1aea151728a5734b7aa20c7a590a9c23deadeabded0b5ca61ffcd678b8810c",
+    "artwork_sha256": "e85f080f303b1ae08e18b0becc43faab364c6890b965c70537f5f2d3c8cbcabc",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      609,
+      1050,
+      1182
+    ],
+    "uniform_scale": 0.24473813020068527,
+    "resize_size": [
+      500,
+      571
+    ],
+    "source_ink_size": [
+      2043,
+      2334
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "briar-observatory",
+    "type": "tee",
+    "side": "back",
+    "color": "White",
+    "image": "briar-observatory_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 271946,
+    "sha256": "bb0072b716c0f33579913722ccb606216da7e80efcd531fb760c7fe8507b64e7",
+    "before_sha256": "7c7ceff91630c6441f9e26778963add682020e5c97c30742dc64b92a967b7d18",
+    "artwork_sha256": "06fb827ac4599e0e068e77cc8f8ffaa46dcb5500417c14ce18e70d426a509623",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      610,
+      1051,
+      1174
+    ],
+    "uniform_scale": 0.2175805047867711,
+    "resize_size": [
+      500,
+      564
+    ],
+    "source_ink_size": [
+      2298,
+      2593
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "briar-observatory",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "briar-observatory_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 203501,
+    "sha256": "34615e09173b8151cdcbbadedd447a71e93a7f227aa41a952c9c95f90eddb3f4",
+    "before_sha256": "f7514f47962f5d39a26f5d75caf6176abff5953d5d61b24189c15592c4d5ed49",
+    "artwork_sha256": "06fb827ac4599e0e068e77cc8f8ffaa46dcb5500417c14ce18e70d426a509623",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      610,
+      1052,
+      1174
+    ],
+    "uniform_scale": 0.2175805047867711,
+    "resize_size": [
+      500,
+      564
+    ],
+    "source_ink_size": [
+      2298,
+      2593
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "velvet-spore-window",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "velvet-spore-window_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 267450,
+    "sha256": "f10e0672bfb9c1df466362cf9d159a683b438ea334cf5af949437e298728eabc",
+    "before_sha256": "6a3c29e31c790aacf3cddba3356f14c14a4f6508b603bc428b1126a071b78f93",
+    "artwork_sha256": "168c0590c46675a74d4a9b1fdb7fa4b2cf570db9e6f8e9421b588952f146a306",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      610,
+      1050,
+      1234
+    ],
+    "uniform_scale": 0.27188689505165853,
+    "resize_size": [
+      500,
+      623
+    ],
+    "source_ink_size": [
+      1839,
+      2292
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5704545454545454,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "velvet-spore-window",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "velvet-spore-window_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 211258,
+    "sha256": "04a3e5a407ecf9237c482d74d916f8b39363bd4dfcef9e61f8032ffee6c8cb95",
+    "before_sha256": "175a2af81cd9ebbbb9f3aca6e87cfa0a2e7b017505feaf0c794d28a0fc60af9c",
+    "artwork_sha256": "168c0590c46675a74d4a9b1fdb7fa4b2cf570db9e6f8e9421b588952f146a306",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      610,
+      1051,
+      1234
+    ],
+    "uniform_scale": 0.27188689505165853,
+    "resize_size": [
+      500,
+      623
+    ],
+    "source_ink_size": [
+      1839,
+      2292
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5704545454545454,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "seedkeeper-key",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "seedkeeper-key_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 251399,
+    "sha256": "7aeadde34421d3ce3b4735cf7e4f199f1defea5e2bca5019be576ff490283fb6",
+    "before_sha256": "2990d2e97350ba1fbfcc12f75c44e5647aae5b8e9ba42e2de563241d9d230c39",
+    "artwork_sha256": "5bae89cf3b3352aefca27ca805d3003bf3b356c6d5e20f409945de8a44a2ba23",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      610,
+      1051,
+      1143
+    ],
+    "uniform_scale": 0.2627430373095113,
+    "resize_size": [
+      500,
+      533
+    ],
+    "source_ink_size": [
+      1903,
+      2029
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "seedkeeper-key",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "seedkeeper-key_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 188347,
+    "sha256": "6838047fd795a45425c63bdfd3e77ba497a04da8367a306b967b7b9689dcbaf7",
+    "before_sha256": "ab1cd16d19516315f2079454024c87b35cc98a538aeeaefd5bbb79fe65b0a42e",
+    "artwork_sha256": "5bae89cf3b3352aefca27ca805d3003bf3b356c6d5e20f409945de8a44a2ba23",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      610,
+      1052,
+      1143
+    ],
+    "uniform_scale": 0.2627430373095113,
+    "resize_size": [
+      500,
+      533
+    ],
+    "source_ink_size": [
+      1903,
+      2029
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "night-bloom-ledger",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "White",
+    "image": "night-bloom-ledger_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 305133,
+    "sha256": "d962beee8e430327de87160bfc2e12c1ea3c52432302ce53d5359d1a932a84b7",
+    "before_sha256": "1ef98db1b517b5f0ae6fcdde70c6cec4298b8572c68d1b3efc42c24808d8bb28",
+    "artwork_sha256": "4b9dd4f380e84f31da3aaa8400545ecddb23a98f77aabe7e1c865991b6535885",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      580,
+      609,
+      1021,
+      1150
+    ],
+    "uniform_scale": 0.19080659150043366,
+    "resize_size": [
+      440,
+      539
+    ],
+    "source_ink_size": [
+      2306,
+      2826
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55125,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "night-bloom-ledger",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "night-bloom-ledger_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 223181,
+    "sha256": "3eb1a52bb1f57f73c8c2366a80f3e8727bcf2e56587141b71c7ce13e31ade451",
+    "before_sha256": "a79e172acd007c5b132cffb58983256ca8a45b5454ed28a3a5bfe9f5e5ba3afd",
+    "artwork_sha256": "4b9dd4f380e84f31da3aaa8400545ecddb23a98f77aabe7e1c865991b6535885",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      581,
+      609,
+      1022,
+      1150
+    ],
+    "uniform_scale": 0.19080659150043366,
+    "resize_size": [
+      440,
+      539
+    ],
+    "source_ink_size": [
+      2306,
+      2826
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55125,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark"
+  },
+  {
+    "slug": "cloud-in-a-cup",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "cloud-in-a-cup_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 245910,
+    "sha256": "f10bfa97b5fdf7729d67f9a62bd58297a83d124ce859f3875cee459cc439b091",
+    "before_sha256": "fdd325cdf01c7e5ee11975dec66e025042951c378d0b5e3760ec929bd529d036",
+    "artwork_sha256": "b4933c37df60a80a516a13b0c18e1547af58dd0fea58333ff4df23dfb04f2437",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      609,
+      1051,
+      1101
+    ],
+    "uniform_scale": 0.249500998003992,
+    "resize_size": [
+      500,
+      490
+    ],
+    "source_ink_size": [
+      2004,
+      1965
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "cloud-in-a-cup",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cloud-in-a-cup_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 186436,
+    "sha256": "922842000cf403b1fbbe348c3ec7f09c9c7be602de67e183ae56bd30233ef0a7",
+    "before_sha256": "49ce68400ebb212b7f7495c9d489efd583181a530052ab790f5ea3d326562e65",
+    "artwork_sha256": "b4933c37df60a80a516a13b0c18e1547af58dd0fea58333ff4df23dfb04f2437",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      609,
+      1052,
+      1101
+    ],
+    "uniform_scale": 0.249500998003992,
+    "resize_size": [
+      500,
+      490
+    ],
+    "source_ink_size": [
+      2004,
+      1965
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "drizzle-delivery",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "drizzle-delivery_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 250770,
+    "sha256": "4e38d61f064569ec5fd5c387f6d76cd4539daff5853d0f497742949fe92b888b",
+    "before_sha256": "256a82ecc24e614406124d1bcb5a7ec521c63e2f355a18a662d8ae4c559e38f6",
+    "artwork_sha256": "286cab88be90c1d19c3fa453ce7ef9de49f8259dca7565be6ce39698f23b70f5",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      610,
+      1049,
+      1003
+    ],
+    "uniform_scale": 0.2303086135421465,
+    "resize_size": [
+      500,
+      392
+    ],
+    "source_ink_size": [
+      2171,
+      1700
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5659090909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "drizzle-delivery",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "drizzle-delivery_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 186523,
+    "sha256": "04b7e240da1e20f53bc57f84f4369311954f90541a83f5a806eada70d7596587",
+    "before_sha256": "224d7675274978daa5ba7383a219dd60ca7182087a3e7d79deb479bbb855b85a",
+    "artwork_sha256": "286cab88be90c1d19c3fa453ce7ef9de49f8259dca7565be6ce39698f23b70f5",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      552,
+      610,
+      1050,
+      1003
+    ],
+    "uniform_scale": 0.2303086135421465,
+    "resize_size": [
+      500,
+      392
+    ],
+    "source_ink_size": [
+      2171,
+      1700
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5659090909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "sunbreak-envelope",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "sunbreak-envelope_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 251510,
+    "sha256": "839f176cfbeb0b33a11a9f283740e9ecf9b1fe94e214a388c9e565dd3a62add6",
+    "before_sha256": "d4bbed07b6eb733757e45b9791f67f2154f6f89a6ec856aff54dbcc9b720842e",
+    "artwork_sha256": "dca5c39a38494f934337704b7a363e516b794c24f81ac739ff19b8d7a93ff919",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      611,
+      1051,
+      1248
+    ],
+    "uniform_scale": 0.28785261945883706,
+    "resize_size": [
+      500,
+      637
+    ],
+    "source_ink_size": [
+      1737,
+      2213
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "sunbreak-envelope",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "sunbreak-envelope_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 190150,
+    "sha256": "97b743450f55a78b0afb530ba0c3476c5900e9c5424911b87083dcf16cb5315b",
+    "before_sha256": "7576c149964c38c50ca4b7ded75e0d251f34fb9dccc71e0bbd9b877e71358dbe",
+    "artwork_sha256": "dca5c39a38494f934337704b7a363e516b794c24f81ac739ff19b8d7a93ff919",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      611,
+      1052,
+      1248
+    ],
+    "uniform_scale": 0.28785261945883706,
+    "resize_size": [
+      500,
+      637
+    ],
+    "source_ink_size": [
+      1737,
+      2213
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "puddle-pocket-garden",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "puddle-pocket-garden_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 243380,
+    "sha256": "f6339dc9e8aa9936fdfa0425a3352c0b4d14a4aea3eb6473c5766d885ec04c3b",
+    "before_sha256": "21b73f7ca3cd0f7cbfcd9cfdf2706bb84b64916b684f20cdc61bc5e9d619fe79",
+    "artwork_sha256": "86ba129eeff72056e75e378adc8e623e724b779731f9ced881c408992c668364",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      610,
+      1048,
+      949
+    ],
+    "uniform_scale": 0.24594195769798327,
+    "resize_size": [
+      500,
+      338
+    ],
+    "source_ink_size": [
+      2033,
+      1376
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 2.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "puddle-pocket-garden",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "puddle-pocket-garden_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 179849,
+    "sha256": "02c03a1bf7e2611eea65d204c5e61d0e1be336d446e2e1399c5d779907eb8674",
+    "before_sha256": "9da4edcc54472ac942d5416bbf3df013aa7db8d1d93dbdea33950e5725e1b432",
+    "artwork_sha256": "86ba129eeff72056e75e378adc8e623e724b779731f9ced881c408992c668364",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      610,
+      1049,
+      949
+    ],
+    "uniform_scale": 0.24594195769798327,
+    "resize_size": [
+      500,
+      338
+    ],
+    "source_ink_size": [
+      2033,
+      1376
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "breeze-jar",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "breeze-jar_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 251180,
+    "sha256": "85c9fcf917ab199837a4e987a8968a291c1cb59d5ec7888b41737530b3f70d15",
+    "before_sha256": "65f8ac75a95ba9682d31bd73eaedc3602d8e3650f6b4a43cf18cac6bbd234a00",
+    "artwork_sha256": "a1d97352d70ce3046909295df35b5d0daf0992d18dbbb092fc17f56f19b27a13",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      611,
+      1049,
+      1078
+    ],
+    "uniform_scale": 0.22114108801415303,
+    "resize_size": [
+      500,
+      467
+    ],
+    "source_ink_size": [
+      2261,
+      2110
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "breeze-jar",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "breeze-jar_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 185588,
+    "sha256": "66cb2b4ef5702a9c0d73527f678500caafb99c04c6be0a07a87468b64341725f",
+    "before_sha256": "c6557a25c673f6b9a327a5495b9736ab94198a118e7f7f225612fd92d6609c6f",
+    "artwork_sha256": "a1d97352d70ce3046909295df35b5d0daf0992d18dbbb092fc17f56f19b27a13",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      611,
+      1049,
+      1078
+    ],
+    "uniform_scale": 0.22114108801415303,
+    "resize_size": [
+      500,
+      467
+    ],
+    "source_ink_size": [
+      2261,
+      2110
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "forecast-quilt",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "White",
+    "image": "forecast-quilt_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 308399,
+    "sha256": "33e937ee8307f864bedad27a5af8cf6e700f40bb6fa9e3a2803aabb0c30e562a",
+    "before_sha256": "4113e1c9ac1649d13abed84e076f9e685215b4e19a8a17f4c00eb9c4bf5e8981",
+    "artwork_sha256": "91613828b6409a7391c881f11899ccf49a75d44cae3216ec082b9bcc3c925587",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      578,
+      609,
+      1021,
+      1174
+    ],
+    "uniform_scale": 0.2283341982355994,
+    "resize_size": [
+      440,
+      563
+    ],
+    "source_ink_size": [
+      1927,
+      2467
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55375,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "forecast-quilt",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "forecast-quilt_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 232496,
+    "sha256": "b0a67747b543e6f148cedb6590104d61d5f8925a595ec855cd1588da08bb94e8",
+    "before_sha256": "f42d691481d9f275a9c0fd8ad8db25572ad60f4ad1d95cfe887bbfb7df7df7b3",
+    "artwork_sha256": "91613828b6409a7391c881f11899ccf49a75d44cae3216ec082b9bcc3c925587",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      579,
+      609,
+      1022,
+      1174
+    ],
+    "uniform_scale": 0.2283341982355994,
+    "resize_size": [
+      440,
+      563
+    ],
+    "source_ink_size": [
+      1927,
+      2467
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55375,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "moonnap-balloon",
+    "type": "hoodie",
+    "side": "front",
+    "color": "White",
+    "image": "moonnap-balloon_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 300104,
+    "sha256": "614d681b0cb030dd03d403c6875eed05a932133f4691638a9a3ebb4c5f6cdb45",
+    "before_sha256": "ae5f8da2877e313d42a8031a2faf9b68acfe1ebcb66ceef0fea88a3c81edce94",
+    "artwork_sha256": "d7623ac26660d3bb00985a954ace057d6f8145bd2ace1adc1833738aca193c12",
+    "print_zone": [
+      560,
+      850,
+      1040,
+      1420
+    ],
+    "ink_box": [
+      568,
+      860,
+      1030,
+      1347
+    ],
+    "uniform_scale": 0.20918599363346976,
+    "resize_size": [
+      460,
+      487
+    ],
+    "source_ink_size": [
+      2199,
+      2328
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5634146341463414,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "moonnap-balloon",
+    "type": "hoodie",
+    "side": "front",
+    "color": "Black",
+    "image": "moonnap-balloon_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 215961,
+    "sha256": "fe39a38b96963a6d92d7659dbb60b4d39e645a8006a9e862d587aed046f4b48e",
+    "before_sha256": "d644f35ce4941890eebbe26b65dd4acc518872927905fce6d9856495e9d7db53",
+    "artwork_sha256": "d7623ac26660d3bb00985a954ace057d6f8145bd2ace1adc1833738aca193c12",
+    "print_zone": [
+      560,
+      850,
+      1040,
+      1420
+    ],
+    "ink_box": [
+      569,
+      860,
+      1030,
+      1347
+    ],
+    "uniform_scale": 0.20918599363346976,
+    "resize_size": [
+      460,
+      487
+    ],
+    "source_ink_size": [
+      2199,
+      2328
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5621951219512196,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "cute"
+  },
+  {
+    "slug": "dandelion-feedback",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "dandelion-feedback_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 276296,
+    "sha256": "d56fc42b88e10e608b03866eb5b7ff244480f9555e3694dbcaa83c65fa085f36",
+    "before_sha256": "c8be5b595cffb457ad7eb5185c916d2a5e2791bd6cea1884e4f1bd42cc9cc413",
+    "artwork_sha256": "b2d342a36dde7358dac2aabfba4f98eba548c19bbfa3094964fe3b10f54101dd",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      609,
+      1048,
+      1164
+    ],
+    "uniform_scale": 0.2303086135421465,
+    "resize_size": [
+      500,
+      553
+    ],
+    "source_ink_size": [
+      2171,
+      2402
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5647727272727273,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "dandelion-feedback",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "dandelion-feedback_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 220145,
+    "sha256": "25f99726c7c9ebe0f1b054d6e8fc17e8d1d33e4d9f31e5257203385dbce9231d",
+    "before_sha256": "ed054e1032c6298cdc4c321bedaeb5b184d8706aacafb7ea56ac2ccf8f307722",
+    "artwork_sha256": "b2d342a36dde7358dac2aabfba4f98eba548c19bbfa3094964fe3b10f54101dd",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      552,
+      609,
+      1049,
+      1164
+    ],
+    "uniform_scale": 0.2303086135421465,
+    "resize_size": [
+      500,
+      553
+    ],
+    "source_ink_size": [
+      2171,
+      2402
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5647727272727273,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "stairwell-static",
+    "type": "tee",
+    "side": "back",
+    "color": "White",
+    "image": "stairwell-static_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 302588,
+    "sha256": "3d8c89454bb5c9261baa660a2a88294f491e03f68f0a6d6fe7de4949efabf809",
+    "before_sha256": "650e476c242dea3a97e6549aa3da52cb1bc1f9c0ec09598fabbeeae404375c0c",
+    "artwork_sha256": "20187ce26527a7a11fbee5ab51088ca4bf196c41faa68d43ee8e6d73fe7e79d9",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      609,
+      1051,
+      1103
+    ],
+    "uniform_scale": 0.20635575732562939,
+    "resize_size": [
+      500,
+      492
+    ],
+    "source_ink_size": [
+      2423,
+      2384
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "stairwell-static",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "stairwell-static_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 244889,
+    "sha256": "65b84e6d65fe98e245c86c2005bbadf8ca18c81bfc0a20f88a36723bbcff1425",
+    "before_sha256": "c9e80bd0aae085f43b0e31f7fefc165a44cdd7d48f801d2c4fbdc42df6284ce4",
+    "artwork_sha256": "20187ce26527a7a11fbee5ab51088ca4bf196c41faa68d43ee8e6d73fe7e79d9",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      609,
+      1052,
+      1103
+    ],
+    "uniform_scale": 0.20635575732562939,
+    "resize_size": [
+      500,
+      492
+    ],
+    "source_ink_size": [
+      2423,
+      2384
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "paper-rain-shelter",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "paper-rain-shelter_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 258526,
+    "sha256": "20fea886af0e3fb964dc9fc97f08371a0db0894395ec11049c938f153a344e9a",
+    "before_sha256": "504162898b6cbefefe6054076d47630dd713b913ca52ff43664b616f3663c463",
+    "artwork_sha256": "4c20fa99dc68393010f9ead46e90d8b414af63c55f31120b6de7b4028abc8356",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      609,
+      1051,
+      1102
+    ],
+    "uniform_scale": 0.22411474675033619,
+    "resize_size": [
+      500,
+      492
+    ],
+    "source_ink_size": [
+      2231,
+      2197
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "paper-rain-shelter",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "paper-rain-shelter_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 196729,
+    "sha256": "9c356ceb5d0f3b8b3754b1fb3376eae12bb72e3bd69555c3ce771f4c5d6bf677",
+    "before_sha256": "a5342162831d388f40f8864f82a6a346b5b89811e97f10398ad15dcbe7364661",
+    "artwork_sha256": "4c20fa99dc68393010f9ead46e90d8b414af63c55f31120b6de7b4028abc8356",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      609,
+      1052,
+      1102
+    ],
+    "uniform_scale": 0.22411474675033619,
+    "resize_size": [
+      500,
+      492
+    ],
+    "source_ink_size": [
+      2231,
+      2197
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "cracked-dial-bloom",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "cracked-dial-bloom_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 255805,
+    "sha256": "164757b0ed7f5dcb5c0aca99256017f2af30097d72fd82a7aeffdb2bfaed115d",
+    "before_sha256": "6df1cd85b62efd880aec8f308807b39e4be4d72f398ef326e27ca1010dd7a002",
+    "artwork_sha256": "4cc7fac88266255ce9d742ad2be03845e57b7d0cda9bf23059ecb54de99c8020",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      611,
+      1051,
+      1155
+    ],
+    "uniform_scale": 0.26413100898045433,
+    "resize_size": [
+      500,
+      544
+    ],
+    "source_ink_size": [
+      1893,
+      2058
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "cracked-dial-bloom",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cracked-dial-bloom_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 195503,
+    "sha256": "47b8a75e85266a2eb0ce006ea771e725cf24a8cee108f61234f10b734000b4a7",
+    "before_sha256": "90011741894af8dac4923730ff9716462a3f024392f48e27a333c878294e2df9",
+    "artwork_sha256": "4cc7fac88266255ce9d742ad2be03845e57b7d0cda9bf23059ecb54de99c8020",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      611,
+      1052,
+      1155
+    ],
+    "uniform_scale": 0.26413100898045433,
+    "resize_size": [
+      500,
+      544
+    ],
+    "source_ink_size": [
+      1893,
+      2058
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "sidewalk-afterimage",
+    "type": "tee",
+    "side": "back",
+    "color": "White",
+    "image": "sidewalk-afterimage_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 274917,
+    "sha256": "9f0203f5244a70695eeef1f316b0dca6f3ceed7d8e96a66f2e5f0ab60a341dfb",
+    "before_sha256": "ea74c8503659d509d62a991dfad515311c1a456cc6a8d8dd708e4a12fd5c3857",
+    "artwork_sha256": "4cdbdbf4891209bd20ff2f88c2fe1eabdf838b4c703bbf1a7db35fb8e7b40e87",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      609,
+      1048,
+      1024
+    ],
+    "uniform_scale": 0.2103491796381994,
+    "resize_size": [
+      500,
+      413
+    ],
+    "source_ink_size": [
+      2377,
+      1963
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5659090909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "sidewalk-afterimage",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "sidewalk-afterimage_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 211457,
+    "sha256": "0dfdad1482e560855d397d62d1d8add74a7db4d4117795fd319cfb2716b08c61",
+    "before_sha256": "f7808f3d0d7ea56fb0c591766cfb9cd7fb47b29edacdc778c0fb667cd2468614",
+    "artwork_sha256": "4cdbdbf4891209bd20ff2f88c2fe1eabdf838b4c703bbf1a7db35fb8e7b40e87",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      609,
+      1049,
+      1024
+    ],
+    "uniform_scale": 0.2103491796381994,
+    "resize_size": [
+      500,
+      413
+    ],
+    "source_ink_size": [
+      2377,
+      1963
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5659090909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "fenceline-seeds",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "White",
+    "image": "fenceline-seeds_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 338880,
+    "sha256": "71f0351f6df9db3cec920c43403939025646205d9202adde631428f416f5963b",
+    "before_sha256": "c4c33b77aa4e56c5cacf033880ad6c10ed44a112cfc1b17dcbacdac21462f64d",
+    "artwork_sha256": "f459e2600d48e6749e39588f2518ef11551181b4b3a78b78d15cb066323abf64",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      578,
+      609,
+      1021,
+      1066
+    ],
+    "uniform_scale": 0.20962363030014292,
+    "resize_size": [
+      440,
+      455
+    ],
+    "source_ink_size": [
+      2099,
+      2171
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55375,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "fenceline-seeds",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "fenceline-seeds_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 267173,
+    "sha256": "bd8195a8fa2f31d3038b90f9625083eb4e9071d06c0c3a4e36a8f063cc01630f",
+    "before_sha256": "7b842a74c406c8b8ac9f0d8ea2efc61d78296477823621abf5a7e71d3495f298",
+    "artwork_sha256": "f459e2600d48e6749e39588f2518ef11551181b4b3a78b78d15cb066323abf64",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      579,
+      609,
+      1022,
+      1066
+    ],
+    "uniform_scale": 0.20962363030014292,
+    "resize_size": [
+      440,
+      455
+    ],
+    "source_ink_size": [
+      2099,
+      2171
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55375,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge"
+  },
+  {
+    "slug": "bubble-orbit-receiver",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "bubble-orbit-receiver_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 276585,
+    "sha256": "3fa310449c70e6933696ecd6a524db449c0910667cab1769b368b47d00db8595",
+    "before_sha256": "c57db10f5b771c71c1fbadc4d64ae156ac62d6b2148529b47e714b4828915bc0",
+    "artwork_sha256": "9bb1f8779932bad060c5227ad4abdbf7caea8ecea65702f8f0ffd584648b6802",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      609,
+      1051,
+      1021
+    ],
+    "uniform_scale": 0.2281021897810219,
+    "resize_size": [
+      500,
+      410
+    ],
+    "source_ink_size": [
+      2192,
+      1799
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5704545454545454,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "bubble-orbit-receiver",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "bubble-orbit-receiver_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 217147,
+    "sha256": "ecded6722ac63e38c0e3b2f38190b207449622ffed2e378d9278fca4257d2500",
+    "before_sha256": "d11a54a4a8316892485dce545d1d01793a80a7f4d55e3f68a95f527154abc83f",
+    "artwork_sha256": "9bb1f8779932bad060c5227ad4abdbf7caea8ecea65702f8f0ffd584648b6802",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      609,
+      1051,
+      1021
+    ],
+    "uniform_scale": 0.2281021897810219,
+    "resize_size": [
+      500,
+      410
+    ],
+    "source_ink_size": [
+      2192,
+      1799
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "pixel-picnic-basket",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "pixel-picnic-basket_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 248356,
+    "sha256": "184070fa04eea5957ddb133adf71b5b1b3eb4785e0b9263aac2ea0de28379034",
+    "before_sha256": "fabc2469294850580a11014dc234a020d651101951b2d8a4679dd612c3505bea",
+    "artwork_sha256": "7da63cf6b19f3fa127b41272d1776211b08f3a3125fd94053646eed88f16ce36",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      609,
+      1050,
+      1151
+    ],
+    "uniform_scale": 0.25176233635448136,
+    "resize_size": [
+      500,
+      540
+    ],
+    "source_ink_size": [
+      1986,
+      2143
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "pixel-picnic-basket",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "pixel-picnic-basket_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 188032,
+    "sha256": "62f9019450373c4a10f1db80b3013890462d24495c2c54b51df9c3757fbcb123",
+    "before_sha256": "a864a94f4d90e237d06116b4f2799eae96d4263200eb645ab490726aae6fa651",
+    "artwork_sha256": "7da63cf6b19f3fa127b41272d1776211b08f3a3125fd94053646eed88f16ce36",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      609,
+      1051,
+      1151
+    ],
+    "uniform_scale": 0.25176233635448136,
+    "resize_size": [
+      500,
+      540
+    ],
+    "source_ink_size": [
+      1986,
+      2143
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "jelly-antenna-garden",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "jelly-antenna-garden_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 261104,
+    "sha256": "4d762b9c0bb895d9081c53fb7ccb995d17ce41ed193948aefd36d62f2e0bcfd9",
+    "before_sha256": "5fa6fb40bea6264b4440057357d94c3baa7e8caf7153f5ae4df9b71b099fda3d",
+    "artwork_sha256": "a6eac223c38f494ee335ba3fa588abe7aa1cb026505408f558b933ff95431d79",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      610,
+      1049,
+      1115
+    ],
+    "uniform_scale": 0.2523977788995457,
+    "resize_size": [
+      500,
+      504
+    ],
+    "source_ink_size": [
+      1981,
+      1997
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "jelly-antenna-garden",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "jelly-antenna-garden_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 198610,
+    "sha256": "6f6ba6f7ec3268ff01cc36bb3135c5f159b26a46bc219f68eb75f3b38a3db93e",
+    "before_sha256": "4bd2cf2ae40b221c08a685414001e7e93d78e2f942e463df9c76260fd50b43e7",
+    "artwork_sha256": "a6eac223c38f494ee335ba3fa588abe7aa1cb026505408f558b933ff95431d79",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      610,
+      1049,
+      1115
+    ],
+    "uniform_scale": 0.2523977788995457,
+    "resize_size": [
+      500,
+      504
+    ],
+    "source_ink_size": [
+      1981,
+      1997
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "cursor-comet-loop",
+    "type": "tee",
+    "side": "back",
+    "color": "White",
+    "image": "cursor-comet-loop_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 272943,
+    "sha256": "79710a9f4053228b1b487eb568ccc547aa29d61672cace108479af04f367a43c",
+    "before_sha256": "b0aef3d8e64bc4efde40cf5ca32554d923bdca532bdcbb08db0599470bb91bbb",
+    "artwork_sha256": "41024f5c7daef1ceb20275526f23f96a02d1202cab385ddd89e2523b1e4b1659",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      611,
+      1049,
+      1111
+    ],
+    "uniform_scale": 0.2041649652919559,
+    "resize_size": [
+      500,
+      500
+    ],
+    "source_ink_size": [
+      2449,
+      2449
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5659090909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "cursor-comet-loop",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "cursor-comet-loop_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 209350,
+    "sha256": "2c578f2bbf63d3441867e934b22f75586db63e816dc2db9cbe8e9f611a876770",
+    "before_sha256": "30814c951e43cbf18bb7b7f0b14eebc391c75d4f6a42e57f939c34abce87d4d9",
+    "artwork_sha256": "41024f5c7daef1ceb20275526f23f96a02d1202cab385ddd89e2523b1e4b1659",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      552,
+      611,
+      1050,
+      1111
+    ],
+    "uniform_scale": 0.2041649652919559,
+    "resize_size": [
+      500,
+      500
+    ],
+    "source_ink_size": [
+      2449,
+      2449
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5659090909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "cloud-disk-fountain",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "cloud-disk-fountain_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 263861,
+    "sha256": "98788cd847658dd08af1f7f91561a416969b54c5ca3bfd63fae62577269cee6f",
+    "before_sha256": "67b4b35d608badeb97cf1d1e8a32784ddd4d59ea77a58ad90947f8ffd875c481",
+    "artwork_sha256": "d4b99a2e7d8e9d037c9be406868f80631b5c9b4bc2040623e31b698de42179cb",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      609,
+      1048,
+      1129
+    ],
+    "uniform_scale": 0.2670940170940171,
+    "resize_size": [
+      500,
+      518
+    ],
+    "source_ink_size": [
+      1872,
+      1941
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 2.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "cloud-disk-fountain",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cloud-disk-fountain_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 200708,
+    "sha256": "d14741714147c618451ed39caa6159504f524d886464ab0c4cf13214165a444f",
+    "before_sha256": "5bae4019fb5f85c5bb9e591db50f0517243714f5da99662e4468162075a97170",
+    "artwork_sha256": "d4b99a2e7d8e9d037c9be406868f80631b5c9b4bc2040623e31b698de42179cb",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      609,
+      1049,
+      1129
+    ],
+    "uniform_scale": 0.2670940170940171,
+    "resize_size": [
+      500,
+      518
+    ],
+    "source_ink_size": [
+      1872,
+      1941
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5681818181818182,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "ribbon-bandwidth",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "White",
+    "image": "ribbon-bandwidth_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 321139,
+    "sha256": "6391bcfaafaf8489f9c77fe2c344f824cdce9a00ff5b33379ce2615fc35b9efb",
+    "before_sha256": "38ea04ce2c184bfab1ecd155a623061528b9f4a1cc0550066e24b906539c6b48",
+    "artwork_sha256": "70ed7eadd431930303d56d504928a2f45c0dfba04a05ee31fb7daf90e21d643d",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      579,
+      610,
+      1019,
+      1123
+    ],
+    "uniform_scale": 0.2262210796915167,
+    "resize_size": [
+      440,
+      513
+    ],
+    "source_ink_size": [
+      1945,
+      2269
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "ribbon-bandwidth",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "ribbon-bandwidth_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 244228,
+    "sha256": "801489b0acf40ca68689c36a5aaab09058e7e5cff02b185454e63bd17f1df0b7",
+    "before_sha256": "8a2b702eabc3e8b7db64967ad74f16064340b528d000ab65ec882d03d40daced",
+    "artwork_sha256": "70ed7eadd431930303d56d504928a2f45c0dfba04a05ee31fb7daf90e21d643d",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      579,
+      610,
+      1020,
+      1123
+    ],
+    "uniform_scale": 0.2262210796915167,
+    "resize_size": [
+      440,
+      513
+    ],
+    "source_ink_size": [
+      1945,
+      2269
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55125,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "satellite-soda-float",
+    "type": "hoodie",
+    "side": "front",
+    "color": "White",
+    "image": "satellite-soda-float_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 299289,
+    "sha256": "15d82408b014dd0783e0914c55f159386c924e0371c11a5a79387c459a124c31",
+    "before_sha256": "7c0581d577c7791ed33ae62a92e39344fa0dcb9448c1d06281bb895ebf430926",
+    "artwork_sha256": "47210ca734d9eca55ec9a491d17a6db3ae4f9d8ba26e99998f33eace00dca7ba",
+    "print_zone": [
+      560,
+      850,
+      1040,
+      1420
+    ],
+    "ink_box": [
+      568,
+      860,
+      1029,
+      1274
+    ],
+    "uniform_scale": 0.20335985853227231,
+    "resize_size": [
+      460,
+      413
+    ],
+    "source_ink_size": [
+      2262,
+      2032
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5621951219512196,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "satellite-soda-float",
+    "type": "hoodie",
+    "side": "front",
+    "color": "Black",
+    "image": "satellite-soda-float_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 219385,
+    "sha256": "6798cf3cd4f5a1d2ca53accc7b9b0b8a700d529cde0c29e34cd24047f3da7a50",
+    "before_sha256": "30560c47470c5dc78607b23a5864b3d9a15d0ab1a51e8a34d4cc66d2f4f2ede2",
+    "artwork_sha256": "47210ca734d9eca55ec9a491d17a6db3ae4f9d8ba26e99998f33eace00dca7ba",
+    "print_zone": [
+      560,
+      850,
+      1040,
+      1420
+    ],
+    "ink_box": [
+      569,
+      860,
+      1030,
+      1274
+    ],
+    "uniform_scale": 0.20335985853227231,
+    "resize_size": [
+      460,
+      413
+    ],
+    "source_ink_size": [
+      2262,
+      2032
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5621951219512196,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "y2k"
+  },
+  {
+    "slug": "waystation-light-courier",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "waystation-light-courier_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 272366,
+    "sha256": "72d1cc34ee471f1bddc976a3233a64d61f6db2fc5652d4638ffa18317f86cc9f",
+    "before_sha256": "d91d09d539a15f9f7469795cde7272470b6a7a37cf7aeda37435c1cf781e4460",
+    "artwork_sha256": "0f55e428e3e34ab633860a455f3afc475ef52634a53e5bf96fe13d32aa076f61",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      610,
+      1051,
+      1136
+    ],
+    "uniform_scale": 0.2336448598130841,
+    "resize_size": [
+      500,
+      526
+    ],
+    "source_ink_size": [
+      2140,
+      2252
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "waystation-light-courier",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "waystation-light-courier_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 210592,
+    "sha256": "6d216f8ae358479b1e09b68c7354b44d006afff791eee1bf0997f370868e7259",
+    "before_sha256": "b2233926802c73ffe2be25b2e7f29487ceb90f6697396286748835ea276a78e6",
+    "artwork_sha256": "0f55e428e3e34ab633860a455f3afc475ef52634a53e5bf96fe13d32aa076f61",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      610,
+      1051,
+      1136
+    ],
+    "uniform_scale": 0.2336448598130841,
+    "resize_size": [
+      500,
+      526
+    ],
+    "source_ink_size": [
+      2140,
+      2252
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5704545454545454,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "cloud-ferry-ticket",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "cloud-ferry-ticket_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 249815,
+    "sha256": "93d2c5827283085ff084297cb89705186d4f5bbd320f45e13206843dcdcb0dd7",
+    "before_sha256": "0fca7268427c90bcd7047c635f170e8f631b341ecadfc0175d309743c3ecb3ef",
+    "artwork_sha256": "b8c0be0ca8e93d4a351f82e216b25d3b507364d2526d90563539daeaf1492a6e",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      609,
+      1050,
+      1021
+    ],
+    "uniform_scale": 0.22512381809995496,
+    "resize_size": [
+      500,
+      410
+    ],
+    "source_ink_size": [
+      2221,
+      1823
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5670454545454545,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "cloud-ferry-ticket",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cloud-ferry-ticket_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 179786,
+    "sha256": "8a84f5c91ee0d73db6a1cffeb01e9869348a1b8f094753f720e74f1bad8934b9",
+    "before_sha256": "0359eaf73f700263eb52e35b7d7c13ea1714f84e4931448d6345c56b96f64e76",
+    "artwork_sha256": "b8c0be0ca8e93d4a351f82e216b25d3b507364d2526d90563539daeaf1492a6e",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      552,
+      609,
+      1051,
+      1021
+    ],
+    "uniform_scale": 0.22512381809995496,
+    "resize_size": [
+      500,
+      410
+    ],
+    "source_ink_size": [
+      2221,
+      1823
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5670454545454545,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "lantern-kite-route",
+    "type": "tee",
+    "side": "back",
+    "color": "White",
+    "image": "lantern-kite-route_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 270126,
+    "sha256": "f063b7f184cd15fd20b5385558eeb8fce467151dd93d52e1b14aecb047f2a4e3",
+    "before_sha256": "6364b7002acc079e5c958275cb028cddc9ebe4d4a9f03b399b626a91e0a788b4",
+    "artwork_sha256": "bb37932ab9b3ab0e9f5971c5dbf0b634a5b6a682d6f8f2c9923b1a9777c6ecfd",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      550,
+      610,
+      1051,
+      1131
+    ],
+    "uniform_scale": 0.20449897750511248,
+    "resize_size": [
+      500,
+      522
+    ],
+    "source_ink_size": [
+      2445,
+      2552
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "lantern-kite-route",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "lantern-kite-route_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 200088,
+    "sha256": "609c950c9c1c7d049290f19ebd9c35190aab9ba0034ffd08849f888200333a14",
+    "before_sha256": "3d4c7bded4a92783654f697feb47f57ddaf8ede8758a6de6f33090461bf9712a",
+    "artwork_sha256": "bb37932ab9b3ab0e9f5971c5dbf0b634a5b6a682d6f8f2c9923b1a9777c6ecfd",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      551,
+      610,
+      1052,
+      1131
+    ],
+    "uniform_scale": 0.20449897750511248,
+    "resize_size": [
+      500,
+      522
+    ],
+    "source_ink_size": [
+      2445,
+      2552
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5693181818181818,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "satchel-seedling-stop",
+    "type": "tee",
+    "side": "front",
+    "color": "White",
+    "image": "satchel-seedling-stop_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 250298,
+    "sha256": "f982d52dc81202d869e44fb5a63981723bfe9458dcbd08fd5811a63fd3548d9e",
+    "before_sha256": "27ed906a332639cf3f2f0019a68d42df736c37d922873158ccaa27e67bedb43a",
+    "artwork_sha256": "bd6d2aa3cfefeafca041a9ab2e9d1f7706811de2eb0fa5f033065f9f0b810257",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      611,
+      1051,
+      1089
+    ],
+    "uniform_scale": 0.24378352023403219,
+    "resize_size": [
+      500,
+      478
+    ],
+    "source_ink_size": [
+      2051,
+      1959
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "satchel-seedling-stop",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "satchel-seedling-stop_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 188837,
+    "sha256": "47f0e8490f59d44651c5010bfe3305229350f012f48dd76998780b3c67c0cc24",
+    "before_sha256": "5b58a865534efc2cd0f22aa22be7b43ed695882e340f1b6a96590b750fdf391c",
+    "artwork_sha256": "bd6d2aa3cfefeafca041a9ab2e9d1f7706811de2eb0fa5f033065f9f0b810257",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      611,
+      1051,
+      1089
+    ],
+    "uniform_scale": 0.24378352023403219,
+    "resize_size": [
+      500,
+      478
+    ],
+    "source_ink_size": [
+      2051,
+      1959
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.0,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.5704545454545454,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "bridge-of-small-lights",
+    "type": "tee",
+    "side": "back",
+    "color": "White",
+    "image": "bridge-of-small-lights_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 266554,
+    "sha256": "e9f5640b63472176d4b0dc113d60eca9ca8b00a5f7b57bd41bef2848dde9b809",
+    "before_sha256": "bb3ca2a554b55693472fe22e544e850084b9bf0617e6b9d0aaeac99697ee4b91",
+    "artwork_sha256": "788dbe83bb7608490f2972a89f3e4a1dcd364e52388c3abcecacc1c0be058962",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      548,
+      609,
+      1051,
+      1031
+    ],
+    "uniform_scale": 0.17946877243359655,
+    "resize_size": [
+      500,
+      420
+    ],
+    "source_ink_size": [
+      2786,
+      2340
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "bridge-of-small-lights",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "bridge-of-small-lights_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 201186,
+    "sha256": "23c98aab77a354d7a4b18b0dbfd1ec4951235cf76c83a9ad188cfd745e9bb3f7",
+    "before_sha256": "916c1b23ce52288592969200e9dd347191fdde6d59cb882cd1e5a4bf33c8c93a",
+    "artwork_sha256": "788dbe83bb7608490f2972a89f3e4a1dcd364e52388c3abcecacc1c0be058962",
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "ink_box": [
+      549,
+      609,
+      1052,
+      1031
+    ],
+    "uniform_scale": 0.17946877243359655,
+    "resize_size": [
+      500,
+      420
+    ],
+    "source_ink_size": [
+      2786,
+      2340
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 880,
+    "ink_width_fraction": 0.571590909090909,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "wind-map-companion",
+    "type": "longsleeve",
+    "side": "front",
+    "color": "White",
+    "image": "wind-map-companion_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 313516,
+    "sha256": "f3a1984ace18a77883094f0abe1a07ea1d864c5848457af2dfce624452d40556",
+    "before_sha256": "d23c97ce801ef2f61f2143f0de89a170d4d68758d7d34da3451666bdf7c2d0cb",
+    "artwork_sha256": "14460a4ee4b5ab7fa77ca2bd58c48ac0d230a3eb09a23f6ea941e79fe2f0688a",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      578,
+      610,
+      1021,
+      1048
+    ],
+    "uniform_scale": 0.20744931636020744,
+    "resize_size": [
+      440,
+      439
+    ],
+    "source_ink_size": [
+      2121,
+      2118
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55375,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "wind-map-companion",
+    "type": "longsleeve",
+    "side": "front",
+    "color": "Black",
+    "image": "wind-map-companion_black_mockup_front.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 228779,
+    "sha256": "926c3420a08cbef02383faca0d779d450b46280679650b0b7fff164a38918d67",
+    "before_sha256": "037798944a5be905d29de8865c93b0cacd0bc9becad1639ec615c0dfb2862a2c",
+    "artwork_sha256": "14460a4ee4b5ab7fa77ca2bd58c48ac0d230a3eb09a23f6ea941e79fe2f0688a",
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "ink_box": [
+      579,
+      610,
+      1022,
+      1048
+    ],
+    "uniform_scale": 0.20744931636020744,
+    "resize_size": [
+      440,
+      439
+    ],
+    "source_ink_size": [
+      2121,
+      2118
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 800,
+    "ink_width_fraction": 0.55375,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired"
+  },
+  {
+    "slug": "rainroot-shelter",
+    "type": "hoodie",
+    "side": "back",
+    "color": "White",
+    "image": "rainroot-shelter_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 310047,
+    "sha256": "c539fa8030d0189247302e1d2632bf1bf237846305e10304b307a71775295aec",
+    "before_sha256": "aa7f1f2fe71005c49d6e2f7be013de1c5692eaf2b7b1b856905bdb2e7e49821d",
+    "artwork_sha256": "957bbd08ad96071e1afa34d86300ab6464a1476a6be1aca7dca9d9963b8f2b0c",
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "ink_box": [
+      576,
+      811,
+      1021,
+      1371
+    ],
+    "uniform_scale": 0.215633423180593,
+    "resize_size": [
+      444,
+      560
+    ],
+    "source_ink_size": [
+      2058,
+      2597
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5426829268292683,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 101,
+    "placement_revision": "961 hoodie-back below hood"
+  },
+  {
+    "slug": "rainroot-shelter",
+    "type": "hoodie",
+    "side": "back",
+    "color": "Black",
+    "image": "rainroot-shelter_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 228423,
+    "sha256": "abbd28eed6dcca2631d892f7820dadee5cacd9ebbd821df155caca570da94b11",
+    "before_sha256": "55c3d720f78cc371cbbe17753baf0a77e5a5c92778ca39862121b48c40a30a23",
+    "artwork_sha256": "957bbd08ad96071e1afa34d86300ab6464a1476a6be1aca7dca9d9963b8f2b0c",
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "ink_box": [
+      577,
+      811,
+      1021,
+      1371
+    ],
+    "uniform_scale": 0.215633423180593,
+    "resize_size": [
+      444,
+      560
+    ],
+    "source_ink_size": [
+      2058,
+      2597
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.0,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5414634146341464,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "dark",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 101,
+    "placement_revision": "961 hoodie-back below hood"
+  },
+  {
+    "slug": "empty-venue-fern",
+    "type": "hoodie",
+    "side": "back",
+    "color": "White",
+    "image": "empty-venue-fern_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 313499,
+    "sha256": "505d6632698de1b95587e39b7d7c3ffb8f952007f91aee4e840d7f640b49663a",
+    "before_sha256": "05388f459d344c1ac5174d047ccd0623af017fa9b76ee655f50cd83bb4cf4ea0",
+    "artwork_sha256": "52033161da94a81e2a8609429a7ccb98016bad6cd51229f9ae20d60d70e37159",
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "ink_box": [
+      572,
+      809,
+      1029,
+      1371
+    ],
+    "uniform_scale": 0.22462896109105496,
+    "resize_size": [
+      455,
+      560
+    ],
+    "source_ink_size": [
+      2027,
+      2493
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5573170731707318,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 99,
+    "placement_revision": "961 hoodie-back below hood"
+  },
+  {
+    "slug": "empty-venue-fern",
+    "type": "hoodie",
+    "side": "back",
+    "color": "Black",
+    "image": "empty-venue-fern_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 237294,
+    "sha256": "2be43fe15839d757932466965bb4031474608df410bd4e90a8b0f907eeba2a3a",
+    "before_sha256": "ed980cab3a58a94e67423d752880f39be58c0580e38348f027e4108afdce79dd",
+    "artwork_sha256": "52033161da94a81e2a8609429a7ccb98016bad6cd51229f9ae20d60d70e37159",
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "ink_box": [
+      573,
+      809,
+      1030,
+      1371
+    ],
+    "uniform_scale": 0.22462896109105496,
+    "resize_size": [
+      455,
+      560
+    ],
+    "source_ink_size": [
+      2027,
+      2493
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 1.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5573170731707318,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "grunge",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 99,
+    "placement_revision": "961 hoodie-back below hood"
+  },
+  {
+    "slug": "last-island-handoff",
+    "type": "hoodie",
+    "side": "back",
+    "color": "White",
+    "image": "last-island-handoff_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 303500,
+    "sha256": "2d308557603b4e60e627dc5b6c296ceebcdfe71f0989c5c9cfa7287494e5e6cf",
+    "before_sha256": "bebf0fb1a5a53b5dddb75e3c4b022cedc432dece4aac9ec959d1fed843c43aaf",
+    "artwork_sha256": "d4acfea2f8df8243d0c588cd2ddb06513f1c631fa218e237e0dc8b134df3d349",
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "ink_box": [
+      568,
+      809,
+      1031,
+      1305
+    ],
+    "uniform_scale": 0.20975832193342453,
+    "resize_size": [
+      460,
+      494
+    ],
+    "source_ink_size": [
+      2193,
+      2354
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5646341463414634,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 99,
+    "placement_revision": "961 hoodie-back below hood"
+  },
+  {
+    "slug": "last-island-handoff",
+    "type": "hoodie",
+    "side": "back",
+    "color": "Black",
+    "image": "last-island-handoff_black_mockup_back.jpg",
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "bytes": 228173,
+    "sha256": "ef3ea2fb685c5648b6a43f2309e174759fef6a7d1c58598232bcc7fe9537e485",
+    "before_sha256": "80cca10959f1fca3d8c6d4243b9786654f8ba5630c7ad8c06724de3e9fb8126e",
+    "artwork_sha256": "d4acfea2f8df8243d0c588cd2ddb06513f1c631fa218e237e0dc8b134df3d349",
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "ink_box": [
+      569,
+      809,
+      1032,
+      1305
+    ],
+    "uniform_scale": 0.20975832193342453,
+    "resize_size": [
+      460,
+      494
+    ],
+    "source_ink_size": [
+      2193,
+      2354
+    ],
+    "alpha_bbox_inside": true,
+    "center_error_px": 0.5,
+    "torso_width_px": 820,
+    "ink_width_fraction": 0.5646341463414634,
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; unchanged approved blank. Hoodie front is existing pocketless/drawstring-free blank, not supplier construction.",
+    "aesthetic": "anime-inspired",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 99,
+    "placement_revision": "961 hoodie-back below hood"
+  }
+]

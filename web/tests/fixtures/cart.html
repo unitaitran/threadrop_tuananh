@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Isolated cart regression</title></head><body><div id="root"></div><script type="module">
+import React, { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { AuthProvider } from '/src/lib/auth.tsx';
+import { CartProvider, useCart } from '/src/lib/cart.tsx';
+function Probe() { window.cartTest = useCart(); return React.createElement('output', null, JSON.stringify({ count: window.cartTest.count, loading: window.cartTest.loading, error: window.cartTest.error })); }
+createRoot(document.getElementById('root')).render(React.createElement(StrictMode, null, React.createElement(AuthProvider, { scope: 'customer' }, React.createElement(CartProvider, null, React.createElement(Probe)))));
+</script></body></html>

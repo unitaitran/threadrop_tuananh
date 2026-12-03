@@ -1,0 +1,34 @@
+/* Used by order detail and the other Ops consumers of LineItem. */
+.ops-app .li-row { display: grid; grid-template-columns: 76px auto minmax(0, 1fr); align-items: center; gap: 10px; padding-block: 12px; }
+.ops-app .li-row .li-thumb { grid-column: 1; grid-row: 1; width: 76px; height: 76px; border-radius: var(--ops-radius); background: var(--ops-subtle); border: 1px solid var(--ops-line); }
+.ops-app .li-files { grid-column: 2; grid-row: 1; display: flex; flex-wrap: nowrap; gap: 8px; min-width: 0; }
+.ops-app .li-row .slot { width: 76px; height: 76px; flex: none; border-radius: var(--ops-radius); background: var(--ops-surface); border: 1px solid var(--ops-line); }
+.ops-app .li-row .li-info { grid-column: 3; grid-row: 1; display: flex; flex-direction: column; padding: 0 0 0 8px; gap: 6px; min-width: 0; }
+.ops-app .li-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--ops-space-4); }
+.ops-app .li-heading > .row { align-items: center; flex: 1; flex-wrap: nowrap; }
+.ops-app .li-row .li-title { display: block; min-width: 0; white-space: normal; overflow: visible; overflow-wrap: anywhere; font-size: 13.5px; font-weight: 600; line-height: 1.35; text-decoration: underline; text-underline-offset: 2px; color: var(--ops-ink); }
+.ops-app .li-row .li-sub, .ops-app .li-row .li-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; color: var(--ops-muted); }
+.ops-app .li-row .li-variant-pill { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 5px; background: #f1f5f9; color: #334155; font-size: 12px; font-weight: 500; }
+.ops-app .li-row .chip-sup { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 5px; border: 0; background: #0284c7; color: #ffffff; font-size: 11.5px; font-weight: 600; }
+.ops-app .li-row .chip-v { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 5px; border: 0; background: #f1f5f9; color: #334155; font-size: 11.5px; font-weight: 500; }
+.ops-app .li-row .li-sku { overflow-wrap: anywhere; white-space: normal; font-size: 11.5px; }
+/* Labels remain discoverable and tappable without hover (including touch). */
+.ops-app .li-row .slot-overlay { opacity: 1; pointer-events: auto; background: transparent; z-index: 1; align-items: flex-end; }
+.ops-app .li-row .slot-overlay-link, .ops-app .li-row .slot-overlay-label { align-items: flex-end; padding: 0; color: var(--ops-ink); text-shadow: none; }
+.ops-app .li-row .slot-overlay-link span, .ops-app .li-row .slot-overlay-label { background: rgba(255, 255, 255, 0.92); font-size: 10.5px; width: 100%; padding: 2px 4px; }
+.ops-app .li-row .slot-del { background: var(--ops-danger); color: var(--ops-surface); box-shadow: none; }
+.li-image-stage { height: min(60vh, 640px); display: flex; align-items: center; justify-content: center; overflow: auto; background: var(--ops-subtle); border-radius: var(--ops-radius); }
+.li-preview-img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform 120ms; }
+.li-preview-tools { display: flex; justify-content: center; flex-wrap: wrap; gap: var(--ops-space-2); margin-top: var(--ops-space-4); }
+.li-preview-tools button, .li-preview-tools a { display: inline-flex; align-items: center; justify-content: center; width: var(--ops-control); height: var(--ops-control); border: 1px solid var(--ops-line); border-radius: var(--ops-radius); background: var(--ops-surface); color: var(--ops-ink); cursor: pointer; }
+.li-preview-tools button:hover, .li-preview-tools a:hover { background: var(--ops-subtle); }
+.li-preview-tools button:disabled { opacity: .45; cursor: not-allowed; }
+@media (max-width: 960px) {
+  .ops-app .li-row { grid-template-columns: 72px minmax(0, 1fr); align-items: start; gap: var(--ops-space-3); }
+  .ops-app .li-row .li-thumb { width: 72px; height: 72px; grid-column: 1; grid-row: 1; }
+  .ops-app .li-row .li-info { grid-column: 2; grid-row: 1; padding-left: 0; }
+  .ops-app .li-files { grid-column: 1 / -1; grid-row: 2; flex-wrap: wrap; }
+  .ops-app .li-heading { flex-wrap: wrap; gap: var(--ops-space-2); }
+  .ops-app .li-heading > .row { flex-basis: 100%; }
+  .ops-app .li-row .slot { width: 72px; height: 72px; }
+}

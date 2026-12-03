@@ -1,0 +1,20 @@
+import { execFileSync } from 'node:child_process';
+import { readFile, writeFile } from 'node:fs/promises';
+import net from 'node:net';
+import assert from 'node:assert/strict';
+const root = new URL('../../audit/fix/loA/', import.meta.url);
+const captures = await Promise.all(['before', 'after'].map(async phase => JSON.parse(await readFile(new URL(`${phase}/capture.json`, root), 'utf8'))));
+const browserPids = new Set(captures.flatMap(c => c.ownedPids));
+const tasklist = execFileSync('tasklist', ['/FO', 'CSV', '/NH'], { encoding: 'utf8' });
+const rows = tasklist.split(/\r?\n/).flatMap(line => { const match = /^"([^"]+)","(\d+)"/.exec(line); return match ? [{ name: match[1], pid: Number(match[2]) }] : []; });
+const trackedBrowsers = rows.filter(p => browserPids.has(p.pid));
+const ownedServers = JSON.parse(execFileSync('powershell.exe', ['-NoProfile', '-Command', "$p = @(Get-CimInstance Win32_Process | Where-Object { ($_.Name -in @('node.exe','dotnet.exe','Threadrop.Api.exe')) -and (($_.CommandLine -like '*t_3153d457*Threadrop.Api.dll*5083*') -or ($_.CommandLine -match 'lo-a-server[.]mjs')) } | Select-Object ProcessId,Name,CreationDate); ConvertTo-Json -InputObject $p -Compress"], { encoding: 'utf8' }).trim());
+async function listening(port) { return new Promise(resolve => { const socket = net.createConnection({ host: '127.0.0.1', port }); const end = value => { socket.destroy(); resolve(value); }; socket.setTimeout(1000, () => end(false)); socket.on('connect', () => end(true)); socket.on('error', () => end(false)); }); }
+const ports = Object.fromEntries(await Promise.all([5083, 5183, 5080, 5180, 5173].map(async port => [port, await listening(port)])));
+const result = { tasklistExit: 0, recordedBrowserPids: [...browserPids], recordedPidsStillPresent: trackedBrowsers, ownedServerCommandsStillPresent: ownedServers, listening: ports, managedSessions: { oldAPI: 'proc_96ac8e1e0c58 killed and curl verified closed', API: 'proc_24b58978d30c killed', initialVite: 'proc_a6e0a6e36351 exited deadline0', finalVite: 'proc_8bd50f6c1b95 killed' }, sharedServicesNotStopped: true };
+await writeFile(new URL('cleanup.json', root), JSON.stringify(result, null, 2));
+console.log(JSON.stringify(result));
+assert.deepEqual(ownedServers, [], 'no owned server/watcher process remains');
+assert.equal(ports[5083], false); assert.equal(ports[5183], false);
+assert.equal(ports[5080], true); assert.equal(ports[5180], true);
+assert.equal(trackedBrowsers.some(p => /msedge|chrome|chromium/i.test(p.name)), false, 'recorded browser PID must not remain a browser');

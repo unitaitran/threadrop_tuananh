@@ -1,0 +1,1306 @@
+[
+  {
+    "slug": "rootbound-lantern",
+    "aesthetic": "dark",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "rootbound-lantern_black_mockup_front.jpg",
+    "url": "/drop01/mockups/rootbound-lantern_black_mockup_front.jpg",
+    "white_image": "rootbound-lantern_mockup_front.jpg",
+    "white_sha256": "1e079a06c56f482b28fa477902ed9b7efab8f7bdff8f608139f8af83317f63e5",
+    "sha256": "86971071222d7c628cc34bc05fe96560d6a664bbd95bc5c5aad994668f2d2a29",
+    "bytes": 211013,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      610,
+      1052,
+      1280
+    ],
+    "artwork_sha256": "2d90ad87feb117a2bcfcaea52232c98989bfedd01ff2edf09f6d084e3f451f13",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "moss-hourglass",
+    "aesthetic": "dark",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "moss-hourglass_black_mockup_front.jpg",
+    "url": "/drop01/mockups/moss-hourglass_black_mockup_front.jpg",
+    "white_image": "moss-hourglass_mockup_front.jpg",
+    "white_sha256": "2dfd9f1d15aacb488a3c2d39b689f65e04d90ce7aa2f5d7ea2b60f2718a1fbbe",
+    "sha256": "7ac2ba4d6758a54bb8f11d8a7b35bcd097f2d0448a3683460e2d5ee70c714466",
+    "bytes": 205781,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      550,
+      609,
+      1050,
+      1182
+    ],
+    "artwork_sha256": "e85f080f303b1ae08e18b0becc43faab364c6890b965c70537f5f2d3c8cbcabc",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "briar-observatory",
+    "aesthetic": "dark",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "briar-observatory_black_mockup_back.jpg",
+    "url": "/drop01/mockups/briar-observatory_black_mockup_back.jpg",
+    "white_image": "briar-observatory_mockup_back.jpg",
+    "white_sha256": "bb0072b716c0f33579913722ccb606216da7e80efcd531fb760c7fe8507b64e7",
+    "sha256": "34615e09173b8151cdcbbadedd447a71e93a7f227aa41a952c9c95f90eddb3f4",
+    "bytes": 203501,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      610,
+      1052,
+      1174
+    ],
+    "artwork_sha256": "06fb827ac4599e0e068e77cc8f8ffaa46dcb5500417c14ce18e70d426a509623",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "velvet-spore-window",
+    "aesthetic": "dark",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "velvet-spore-window_black_mockup_front.jpg",
+    "url": "/drop01/mockups/velvet-spore-window_black_mockup_front.jpg",
+    "white_image": "velvet-spore-window_mockup_front.jpg",
+    "white_sha256": "f10e0672bfb9c1df466362cf9d159a683b438ea334cf5af949437e298728eabc",
+    "sha256": "04a3e5a407ecf9237c482d74d916f8b39363bd4dfcef9e61f8032ffee6c8cb95",
+    "bytes": 211258,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      610,
+      1051,
+      1234
+    ],
+    "artwork_sha256": "168c0590c46675a74d4a9b1fdb7fa4b2cf570db9e6f8e9421b588952f146a306",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "seedkeeper-key",
+    "aesthetic": "dark",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "seedkeeper-key_black_mockup_front.jpg",
+    "url": "/drop01/mockups/seedkeeper-key_black_mockup_front.jpg",
+    "white_image": "seedkeeper-key_mockup_front.jpg",
+    "white_sha256": "7aeadde34421d3ce3b4735cf7e4f199f1defea5e2bca5019be576ff490283fb6",
+    "sha256": "6838047fd795a45425c63bdfd3e77ba497a04da8367a306b967b7b9689dcbaf7",
+    "bytes": 188347,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      610,
+      1052,
+      1143
+    ],
+    "artwork_sha256": "5bae89cf3b3352aefca27ca805d3003bf3b356c6d5e20f409945de8a44a2ba23",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "night-bloom-ledger",
+    "aesthetic": "dark",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "night-bloom-ledger_black_mockup_back.jpg",
+    "url": "/drop01/mockups/night-bloom-ledger_black_mockup_back.jpg",
+    "white_image": "night-bloom-ledger_mockup_back.jpg",
+    "white_sha256": "d962beee8e430327de87160bfc2e12c1ea3c52432302ce53d5359d1a932a84b7",
+    "sha256": "3eb1a52bb1f57f73c8c2366a80f3e8727bcf2e56587141b71c7ce13e31ade451",
+    "bytes": 223181,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      581,
+      609,
+      1022,
+      1150
+    ],
+    "artwork_sha256": "4b9dd4f380e84f31da3aaa8400545ecddb23a98f77aabe7e1c865991b6535885",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "rainroot-shelter",
+    "aesthetic": "dark",
+    "type": "hoodie",
+    "side": "back",
+    "color": "Black",
+    "image": "rainroot-shelter_black_mockup_back.jpg",
+    "url": "/drop01/mockups/rainroot-shelter_black_mockup_back.jpg",
+    "white_image": "rainroot-shelter_mockup_back.jpg",
+    "white_sha256": "c539fa8030d0189247302e1d2632bf1bf237846305e10304b307a71775295aec",
+    "sha256": "abbd28eed6dcca2631d892f7820dadee5cacd9ebbd821df155caca570da94b11",
+    "bytes": 228423,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      577,
+      811,
+      1021,
+      1371
+    ],
+    "artwork_sha256": "957bbd08ad96071e1afa34d86300ab6464a1476a6be1aca7dca9d9963b8f2b0c",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "placement_revision": "961 hoodie-back below hood",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 101
+  },
+  {
+    "slug": "cloud-in-a-cup",
+    "aesthetic": "cute",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cloud-in-a-cup_black_mockup_front.jpg",
+    "url": "/drop01/mockups/cloud-in-a-cup_black_mockup_front.jpg",
+    "white_image": "cloud-in-a-cup_mockup_front.jpg",
+    "white_sha256": "f10bfa97b5fdf7729d67f9a62bd58297a83d124ce859f3875cee459cc439b091",
+    "sha256": "922842000cf403b1fbbe348c3ec7f09c9c7be602de67e183ae56bd30233ef0a7",
+    "bytes": 186436,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      551,
+      609,
+      1052,
+      1101
+    ],
+    "artwork_sha256": "b4933c37df60a80a516a13b0c18e1547af58dd0fea58333ff4df23dfb04f2437",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "drizzle-delivery",
+    "aesthetic": "cute",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "drizzle-delivery_black_mockup_front.jpg",
+    "url": "/drop01/mockups/drizzle-delivery_black_mockup_front.jpg",
+    "white_image": "drizzle-delivery_mockup_front.jpg",
+    "white_sha256": "4e38d61f064569ec5fd5c387f6d76cd4539daff5853d0f497742949fe92b888b",
+    "sha256": "04b7e240da1e20f53bc57f84f4369311954f90541a83f5a806eada70d7596587",
+    "bytes": 186523,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      552,
+      610,
+      1050,
+      1003
+    ],
+    "artwork_sha256": "286cab88be90c1d19c3fa453ce7ef9de49f8259dca7565be6ce39698f23b70f5",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "sunbreak-envelope",
+    "aesthetic": "cute",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "sunbreak-envelope_black_mockup_front.jpg",
+    "url": "/drop01/mockups/sunbreak-envelope_black_mockup_front.jpg",
+    "white_image": "sunbreak-envelope_mockup_front.jpg",
+    "white_sha256": "839f176cfbeb0b33a11a9f283740e9ecf9b1fe94e214a388c9e565dd3a62add6",
+    "sha256": "97b743450f55a78b0afb530ba0c3476c5900e9c5424911b87083dcf16cb5315b",
+    "bytes": 190150,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      611,
+      1052,
+      1248
+    ],
+    "artwork_sha256": "dca5c39a38494f934337704b7a363e516b794c24f81ac739ff19b8d7a93ff919",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "puddle-pocket-garden",
+    "aesthetic": "cute",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "puddle-pocket-garden_black_mockup_front.jpg",
+    "url": "/drop01/mockups/puddle-pocket-garden_black_mockup_front.jpg",
+    "white_image": "puddle-pocket-garden_mockup_front.jpg",
+    "white_sha256": "f6339dc9e8aa9936fdfa0425a3352c0b4d14a4aea3eb6473c5766d885ec04c3b",
+    "sha256": "02c03a1bf7e2611eea65d204c5e61d0e1be336d446e2e1399c5d779907eb8674",
+    "bytes": 179849,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      610,
+      1049,
+      949
+    ],
+    "artwork_sha256": "86ba129eeff72056e75e378adc8e623e724b779731f9ced881c408992c668364",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "breeze-jar",
+    "aesthetic": "cute",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "breeze-jar_black_mockup_front.jpg",
+    "url": "/drop01/mockups/breeze-jar_black_mockup_front.jpg",
+    "white_image": "breeze-jar_mockup_front.jpg",
+    "white_sha256": "85c9fcf917ab199837a4e987a8968a291c1cb59d5ec7888b41737530b3f70d15",
+    "sha256": "66cb2b4ef5702a9c0d73527f678500caafb99c04c6be0a07a87468b64341725f",
+    "bytes": 185588,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      611,
+      1049,
+      1078
+    ],
+    "artwork_sha256": "a1d97352d70ce3046909295df35b5d0daf0992d18dbbb092fc17f56f19b27a13",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "forecast-quilt",
+    "aesthetic": "cute",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "forecast-quilt_black_mockup_back.jpg",
+    "url": "/drop01/mockups/forecast-quilt_black_mockup_back.jpg",
+    "white_image": "forecast-quilt_mockup_back.jpg",
+    "white_sha256": "33e937ee8307f864bedad27a5af8cf6e700f40bb6fa9e3a2803aabb0c30e562a",
+    "sha256": "b0a67747b543e6f148cedb6590104d61d5f8925a595ec855cd1588da08bb94e8",
+    "bytes": 232496,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      579,
+      609,
+      1022,
+      1174
+    ],
+    "artwork_sha256": "91613828b6409a7391c881f11899ccf49a75d44cae3216ec082b9bcc3c925587",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "moonnap-balloon",
+    "aesthetic": "cute",
+    "type": "hoodie",
+    "side": "front",
+    "color": "Black",
+    "image": "moonnap-balloon_black_mockup_front.jpg",
+    "url": "/drop01/mockups/moonnap-balloon_black_mockup_front.jpg",
+    "white_image": "moonnap-balloon_mockup_front.jpg",
+    "white_sha256": "614d681b0cb030dd03d403c6875eed05a932133f4691638a9a3ebb4c5f6cdb45",
+    "sha256": "fe39a38b96963a6d92d7659dbb60b4d39e645a8006a9e862d587aed046f4b48e",
+    "bytes": 215961,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      569,
+      860,
+      1030,
+      1347
+    ],
+    "artwork_sha256": "d7623ac26660d3bb00985a954ace057d6f8145bd2ace1adc1833738aca193c12",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      560,
+      850,
+      1040,
+      1420
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "dandelion-feedback",
+    "aesthetic": "grunge",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "dandelion-feedback_black_mockup_front.jpg",
+    "url": "/drop01/mockups/dandelion-feedback_black_mockup_front.jpg",
+    "white_image": "dandelion-feedback_mockup_front.jpg",
+    "white_sha256": "d56fc42b88e10e608b03866eb5b7ff244480f9555e3694dbcaa83c65fa085f36",
+    "sha256": "25f99726c7c9ebe0f1b054d6e8fc17e8d1d33e4d9f31e5257203385dbce9231d",
+    "bytes": 220145,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      552,
+      609,
+      1049,
+      1164
+    ],
+    "artwork_sha256": "b2d342a36dde7358dac2aabfba4f98eba548c19bbfa3094964fe3b10f54101dd",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "stairwell-static",
+    "aesthetic": "grunge",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "stairwell-static_black_mockup_back.jpg",
+    "url": "/drop01/mockups/stairwell-static_black_mockup_back.jpg",
+    "white_image": "stairwell-static_mockup_back.jpg",
+    "white_sha256": "3d8c89454bb5c9261baa660a2a88294f491e03f68f0a6d6fe7de4949efabf809",
+    "sha256": "65b84e6d65fe98e245c86c2005bbadf8ca18c81bfc0a20f88a36723bbcff1425",
+    "bytes": 244889,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      609,
+      1052,
+      1103
+    ],
+    "artwork_sha256": "20187ce26527a7a11fbee5ab51088ca4bf196c41faa68d43ee8e6d73fe7e79d9",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "paper-rain-shelter",
+    "aesthetic": "grunge",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "paper-rain-shelter_black_mockup_front.jpg",
+    "url": "/drop01/mockups/paper-rain-shelter_black_mockup_front.jpg",
+    "white_image": "paper-rain-shelter_mockup_front.jpg",
+    "white_sha256": "20fea886af0e3fb964dc9fc97f08371a0db0894395ec11049c938f153a344e9a",
+    "sha256": "9c356ceb5d0f3b8b3754b1fb3376eae12bb72e3bd69555c3ce771f4c5d6bf677",
+    "bytes": 196729,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      551,
+      609,
+      1052,
+      1102
+    ],
+    "artwork_sha256": "4c20fa99dc68393010f9ead46e90d8b414af63c55f31120b6de7b4028abc8356",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "cracked-dial-bloom",
+    "aesthetic": "grunge",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cracked-dial-bloom_black_mockup_front.jpg",
+    "url": "/drop01/mockups/cracked-dial-bloom_black_mockup_front.jpg",
+    "white_image": "cracked-dial-bloom_mockup_front.jpg",
+    "white_sha256": "164757b0ed7f5dcb5c0aca99256017f2af30097d72fd82a7aeffdb2bfaed115d",
+    "sha256": "47b8a75e85266a2eb0ce006ea771e725cf24a8cee108f61234f10b734000b4a7",
+    "bytes": 195503,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      551,
+      611,
+      1052,
+      1155
+    ],
+    "artwork_sha256": "4cc7fac88266255ce9d742ad2be03845e57b7d0cda9bf23059ecb54de99c8020",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "sidewalk-afterimage",
+    "aesthetic": "grunge",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "sidewalk-afterimage_black_mockup_back.jpg",
+    "url": "/drop01/mockups/sidewalk-afterimage_black_mockup_back.jpg",
+    "white_image": "sidewalk-afterimage_mockup_back.jpg",
+    "white_sha256": "9f0203f5244a70695eeef1f316b0dca6f3ceed7d8e96a66f2e5f0ab60a341dfb",
+    "sha256": "0dfdad1482e560855d397d62d1d8add74a7db4d4117795fd319cfb2716b08c61",
+    "bytes": 211457,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      551,
+      609,
+      1049,
+      1024
+    ],
+    "artwork_sha256": "4cdbdbf4891209bd20ff2f88c2fe1eabdf838b4c703bbf1a7db35fb8e7b40e87",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "fenceline-seeds",
+    "aesthetic": "grunge",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "fenceline-seeds_black_mockup_back.jpg",
+    "url": "/drop01/mockups/fenceline-seeds_black_mockup_back.jpg",
+    "white_image": "fenceline-seeds_mockup_back.jpg",
+    "white_sha256": "71f0351f6df9db3cec920c43403939025646205d9202adde631428f416f5963b",
+    "sha256": "bd8195a8fa2f31d3038b90f9625083eb4e9071d06c0c3a4e36a8f063cc01630f",
+    "bytes": 267173,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      579,
+      609,
+      1022,
+      1066
+    ],
+    "artwork_sha256": "f459e2600d48e6749e39588f2518ef11551181b4b3a78b78d15cb066323abf64",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "empty-venue-fern",
+    "aesthetic": "grunge",
+    "type": "hoodie",
+    "side": "back",
+    "color": "Black",
+    "image": "empty-venue-fern_black_mockup_back.jpg",
+    "url": "/drop01/mockups/empty-venue-fern_black_mockup_back.jpg",
+    "white_image": "empty-venue-fern_mockup_back.jpg",
+    "white_sha256": "505d6632698de1b95587e39b7d7c3ffb8f952007f91aee4e840d7f640b49663a",
+    "sha256": "2be43fe15839d757932466965bb4031474608df410bd4e90a8b0f907eeba2a3a",
+    "bytes": 237294,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      573,
+      809,
+      1030,
+      1371
+    ],
+    "artwork_sha256": "52033161da94a81e2a8609429a7ccb98016bad6cd51229f9ae20d60d70e37159",
+    "ink_adaptation": "Original ivory/green restored, source alpha unchanged",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "placement_revision": "961 hoodie-back below hood",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 99
+  },
+  {
+    "slug": "bubble-orbit-receiver",
+    "aesthetic": "y2k",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "bubble-orbit-receiver_black_mockup_front.jpg",
+    "url": "/drop01/mockups/bubble-orbit-receiver_black_mockup_front.jpg",
+    "white_image": "bubble-orbit-receiver_mockup_front.jpg",
+    "white_sha256": "3fa310449c70e6933696ecd6a524db449c0910667cab1769b368b47d00db8595",
+    "sha256": "ecded6722ac63e38c0e3b2f38190b207449622ffed2e378d9278fca4257d2500",
+    "bytes": 217147,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      550,
+      609,
+      1051,
+      1021
+    ],
+    "artwork_sha256": "9bb1f8779932bad060c5227ad4abdbf7caea8ecea65702f8f0ffd584648b6802",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "pixel-picnic-basket",
+    "aesthetic": "y2k",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "pixel-picnic-basket_black_mockup_front.jpg",
+    "url": "/drop01/mockups/pixel-picnic-basket_black_mockup_front.jpg",
+    "white_image": "pixel-picnic-basket_mockup_front.jpg",
+    "white_sha256": "184070fa04eea5957ddb133adf71b5b1b3eb4785e0b9263aac2ea0de28379034",
+    "sha256": "62f9019450373c4a10f1db80b3013890462d24495c2c54b51df9c3757fbcb123",
+    "bytes": 188032,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      550,
+      609,
+      1051,
+      1151
+    ],
+    "artwork_sha256": "7da63cf6b19f3fa127b41272d1776211b08f3a3125fd94053646eed88f16ce36",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "jelly-antenna-garden",
+    "aesthetic": "y2k",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "jelly-antenna-garden_black_mockup_front.jpg",
+    "url": "/drop01/mockups/jelly-antenna-garden_black_mockup_front.jpg",
+    "white_image": "jelly-antenna-garden_mockup_front.jpg",
+    "white_sha256": "4d762b9c0bb895d9081c53fb7ccb995d17ce41ed193948aefd36d62f2e0bcfd9",
+    "sha256": "6f6ba6f7ec3268ff01cc36bb3135c5f159b26a46bc219f68eb75f3b38a3db93e",
+    "bytes": 198610,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      610,
+      1049,
+      1115
+    ],
+    "artwork_sha256": "a6eac223c38f494ee335ba3fa588abe7aa1cb026505408f558b933ff95431d79",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "cursor-comet-loop",
+    "aesthetic": "y2k",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "cursor-comet-loop_black_mockup_back.jpg",
+    "url": "/drop01/mockups/cursor-comet-loop_black_mockup_back.jpg",
+    "white_image": "cursor-comet-loop_mockup_back.jpg",
+    "white_sha256": "79710a9f4053228b1b487eb568ccc547aa29d61672cace108479af04f367a43c",
+    "sha256": "2c578f2bbf63d3441867e934b22f75586db63e816dc2db9cbe8e9f611a876770",
+    "bytes": 209350,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      552,
+      611,
+      1050,
+      1111
+    ],
+    "artwork_sha256": "41024f5c7daef1ceb20275526f23f96a02d1202cab385ddd89e2523b1e4b1659",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "cloud-disk-fountain",
+    "aesthetic": "y2k",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cloud-disk-fountain_black_mockup_front.jpg",
+    "url": "/drop01/mockups/cloud-disk-fountain_black_mockup_front.jpg",
+    "white_image": "cloud-disk-fountain_mockup_front.jpg",
+    "white_sha256": "98788cd847658dd08af1f7f91561a416969b54c5ca3bfd63fae62577269cee6f",
+    "sha256": "d14741714147c618451ed39caa6159504f524d886464ab0c4cf13214165a444f",
+    "bytes": 200708,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      609,
+      1049,
+      1129
+    ],
+    "artwork_sha256": "d4b99a2e7d8e9d037c9be406868f80631b5c9b4bc2040623e31b698de42179cb",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "ribbon-bandwidth",
+    "aesthetic": "y2k",
+    "type": "longsleeve",
+    "side": "back",
+    "color": "Black",
+    "image": "ribbon-bandwidth_black_mockup_back.jpg",
+    "url": "/drop01/mockups/ribbon-bandwidth_black_mockup_back.jpg",
+    "white_image": "ribbon-bandwidth_mockup_back.jpg",
+    "white_sha256": "6391bcfaafaf8489f9c77fe2c344f824cdce9a00ff5b33379ce2615fc35b9efb",
+    "sha256": "801489b0acf40ca68689c36a5aaab09058e7e5cff02b185454e63bd17f1df0b7",
+    "bytes": 244228,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      579,
+      610,
+      1020,
+      1123
+    ],
+    "artwork_sha256": "70ed7eadd431930303d56d504928a2f45c0dfba04a05ee31fb7daf90e21d643d",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "satellite-soda-float",
+    "aesthetic": "y2k",
+    "type": "hoodie",
+    "side": "front",
+    "color": "Black",
+    "image": "satellite-soda-float_black_mockup_front.jpg",
+    "url": "/drop01/mockups/satellite-soda-float_black_mockup_front.jpg",
+    "white_image": "satellite-soda-float_mockup_front.jpg",
+    "white_sha256": "15d82408b014dd0783e0914c55f159386c924e0371c11a5a79387c459a124c31",
+    "sha256": "6798cf3cd4f5a1d2ca53accc7b9b0b8a700d529cde0c29e34cd24047f3da7a50",
+    "bytes": 219385,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      569,
+      860,
+      1030,
+      1274
+    ],
+    "artwork_sha256": "47210ca734d9eca55ec9a491d17a6db3ae4f9d8ba26e99998f33eace00dca7ba",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      560,
+      850,
+      1040,
+      1420
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "waystation-light-courier",
+    "aesthetic": "anime-inspired",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "waystation-light-courier_black_mockup_front.jpg",
+    "url": "/drop01/mockups/waystation-light-courier_black_mockup_front.jpg",
+    "white_image": "waystation-light-courier_mockup_front.jpg",
+    "white_sha256": "72d1cc34ee471f1bddc976a3233a64d61f6db2fc5652d4638ffa18317f86cc9f",
+    "sha256": "6d216f8ae358479b1e09b68c7354b44d006afff791eee1bf0997f370868e7259",
+    "bytes": 210592,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      610,
+      1051,
+      1136
+    ],
+    "artwork_sha256": "0f55e428e3e34ab633860a455f3afc475ef52634a53e5bf96fe13d32aa076f61",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "cloud-ferry-ticket",
+    "aesthetic": "anime-inspired",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "cloud-ferry-ticket_black_mockup_front.jpg",
+    "url": "/drop01/mockups/cloud-ferry-ticket_black_mockup_front.jpg",
+    "white_image": "cloud-ferry-ticket_mockup_front.jpg",
+    "white_sha256": "93d2c5827283085ff084297cb89705186d4f5bbd320f45e13206843dcdcb0dd7",
+    "sha256": "8a84f5c91ee0d73db6a1cffeb01e9869348a1b8f094753f720e74f1bad8934b9",
+    "bytes": 179786,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      552,
+      609,
+      1051,
+      1021
+    ],
+    "artwork_sha256": "b8c0be0ca8e93d4a351f82e216b25d3b507364d2526d90563539daeaf1492a6e",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "lantern-kite-route",
+    "aesthetic": "anime-inspired",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "lantern-kite-route_black_mockup_back.jpg",
+    "url": "/drop01/mockups/lantern-kite-route_black_mockup_back.jpg",
+    "white_image": "lantern-kite-route_mockup_back.jpg",
+    "white_sha256": "f063b7f184cd15fd20b5385558eeb8fce467151dd93d52e1b14aecb047f2a4e3",
+    "sha256": "609c950c9c1c7d049290f19ebd9c35190aab9ba0034ffd08849f888200333a14",
+    "bytes": 200088,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      551,
+      610,
+      1052,
+      1131
+    ],
+    "artwork_sha256": "bb37932ab9b3ab0e9f5971c5dbf0b634a5b6a682d6f8f2c9923b1a9777c6ecfd",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "satchel-seedling-stop",
+    "aesthetic": "anime-inspired",
+    "type": "tee",
+    "side": "front",
+    "color": "Black",
+    "image": "satchel-seedling-stop_black_mockup_front.jpg",
+    "url": "/drop01/mockups/satchel-seedling-stop_black_mockup_front.jpg",
+    "white_image": "satchel-seedling-stop_mockup_front.jpg",
+    "white_sha256": "f982d52dc81202d869e44fb5a63981723bfe9458dcbd08fd5811a63fd3548d9e",
+    "sha256": "47f0e8490f59d44651c5010bfe3305229350f012f48dd76998780b3c67c0cc24",
+    "bytes": 188837,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      611,
+      1051,
+      1089
+    ],
+    "artwork_sha256": "bd6d2aa3cfefeafca041a9ab2e9d1f7706811de2eb0fa5f033065f9f0b810257",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "bridge-of-small-lights",
+    "aesthetic": "anime-inspired",
+    "type": "tee",
+    "side": "back",
+    "color": "Black",
+    "image": "bridge-of-small-lights_black_mockup_back.jpg",
+    "url": "/drop01/mockups/bridge-of-small-lights_black_mockup_back.jpg",
+    "white_image": "bridge-of-small-lights_mockup_back.jpg",
+    "white_sha256": "e9f5640b63472176d4b0dc113d60eca9ca8b00a5f7b57bd41bef2848dde9b809",
+    "sha256": "23c98aab77a354d7a4b18b0dbfd1ec4951235cf76c83a9ad188cfd745e9bb3f7",
+    "bytes": 201186,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      549,
+      609,
+      1052,
+      1031
+    ],
+    "artwork_sha256": "788dbe83bb7608490f2972a89f3e4a1dcd364e52388c3abcecacc1c0be058962",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      540,
+      600,
+      1060,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "wind-map-companion",
+    "aesthetic": "anime-inspired",
+    "type": "longsleeve",
+    "side": "front",
+    "color": "Black",
+    "image": "wind-map-companion_black_mockup_front.jpg",
+    "url": "/drop01/mockups/wind-map-companion_black_mockup_front.jpg",
+    "white_image": "wind-map-companion_mockup_front.jpg",
+    "white_sha256": "f3a1984ace18a77883094f0abe1a07ea1d864c5848457af2dfce624452d40556",
+    "sha256": "926c3420a08cbef02383faca0d779d450b46280679650b0b7fff164a38918d67",
+    "bytes": 228779,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      579,
+      610,
+      1022,
+      1048
+    ],
+    "artwork_sha256": "14460a4ee4b5ab7fa77ca2bd58c48ac0d230a3eb09a23f6ea941e79fe2f0688a",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      570,
+      600,
+      1030,
+      1360
+    ],
+    "placement_revision": "t_79fca3b9 torso-safe whole-artwork scale"
+  },
+  {
+    "slug": "last-island-handoff",
+    "aesthetic": "anime-inspired",
+    "type": "hoodie",
+    "side": "back",
+    "color": "Black",
+    "image": "last-island-handoff_black_mockup_back.jpg",
+    "url": "/drop01/mockups/last-island-handoff_black_mockup_back.jpg",
+    "white_image": "last-island-handoff_mockup_back.jpg",
+    "white_sha256": "2d308557603b4e60e627dc5b6c296ceebcdfe71f0989c5c9cfa7287494e5e6cf",
+    "sha256": "ef3ea2fb685c5648b6a43f2309e174759fef6a7d1c58598232bcc7fe9537e485",
+    "bytes": 228173,
+    "dimensions": [
+      1600,
+      2000
+    ],
+    "ink_box": [
+      569,
+      809,
+      1032,
+      1305
+    ],
+    "artwork_sha256": "d4acfea2f8df8243d0c588cd2ddb06513f1c631fa218e237e0dc8b134df3d349",
+    "ink_adaptation": "Dark outline ink lifted to ivory for black substrate; pastel fills and source alpha preserved",
+    "provenance": "AI DIGITAL RENDER — NOT A PHOTOGRAPH; recolored approved blank geometry",
+    "styles": [
+      "Adult",
+      "Youth"
+    ],
+    "print_zone": [
+      560,
+      800,
+      1040,
+      1380
+    ],
+    "placement_revision": "961 hoodie-back below hood",
+    "hood_exclusion_pass": true,
+    "garment_boundary_pass": true,
+    "hood_clearance_lower_bound_px": 99
+  }
+]

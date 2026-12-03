@@ -1,0 +1,129 @@
+/* Product photography contract: Drop 01 mockups are 1600 × 2000.
+   Keep this separate from editor/Preview logic owned by other workers. */
+:root { --product-photo-bg: #dedede; }
+
+/* Home, shop, search results and related products reserve identical rows. */
+.storefront-root .tr-product-image,
+.storefront-root .tr-aesthetic-grid .tr-aesthetic-tile,
+.storefront-root .tr-editorial-art {
+  aspect-ratio: 4 / 5;
+  max-height: none;
+  background: var(--product-photo-bg);
+}
+.storefront-root .tr-product-image img,
+.storefront-root .tr-aesthetic-grid .tr-aesthetic-tile > img,
+.storefront-root .tr-editorial-art > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: none;
+  transform: none;
+}
+@media (max-width: 760px) {
+  .storefront-root .tr-aesthetic-grid .tr-aesthetic-tile:last-child,
+  .storefront-root .tr-product-grid > .tr-product:last-child:nth-child(odd) .tr-product-image {
+    grid-column: auto;
+    aspect-ratio: 4 / 5;
+    max-height: none;
+  }
+}
+
+/* Keep labels below the complete mockup, never over the print. */
+.storefront-root .tr-aesthetic-grid .tr-aesthetic-tile,
+.storefront-root .tr-aesthetic-grid .tr-aesthetic-tile:last-child {
+  aspect-ratio: auto;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+}
+.storefront-root .tr-aesthetic-grid .tr-aesthetic-tile > img {
+  position: relative;
+  inset: auto;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  background: var(--product-photo-bg);
+}
+.storefront-root .tr-aesthetic-tile::after { display: none; }
+/* Leave room for display-font glyphs extending beyond their line box. */
+.storefront-root .tr-aesthetic-tile .tr-tile-caption { position: static; padding: 16px 0 8px; }
+.storefront-root .tr-aesthetic-tile .tr-tile-number { color: #555; }
+
+/* Shared ProductImg: all callers show the complete garment, including old
+   square photos (contain), while the layout is reserved before image decode. */
+.ph.product-image {
+  aspect-ratio: 4 / 5;
+  background: var(--product-photo-bg);
+  padding: 0;
+}
+.ph.product-image > img { object-fit: contain; padding: 0; }
+.storefront-root .store-product-stage,
+.storefront-root .store-product-stage > .product-image {
+  aspect-ratio: 4 / 5;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: var(--product-photo-bg);
+}
+.storefront-root .store-product-thumb {
+  aspect-ratio: 4 / 5;
+  background: var(--product-photo-bg);
+}
+.storefront-root .store-bag-line .product-image,
+.storefront-root.store-checkout .line .product-image {
+  aspect-ratio: 4 / 5;
+  padding: 0;
+  border: 0;
+  background: var(--product-photo-bg);
+}
+.storefront-root .trk .item .ph.product-image { height: auto; background: var(--product-photo-bg); }
+
+/* Fixed-size recommendation and order images in both chat implementations. */
+.cbox .discovery-card img { width: 68px; height: 85px; }
+.chat-order-line-img { width: 42px; height: 52.5px; border: 0; }
+.inbox-prod img { width: 44px; height: 55px; }
+.sales-chat-product .sales-chat-product-image { width: 60px; height: 75px; }
+.cbox .discovery-card img,
+.chat-order-line-img,
+.inbox-prod img { aspect-ratio: 4 / 5; object-fit: contain; background: var(--product-photo-bg); }
+
+/* Ops: order lines, media gallery, variant mockups and image picker.
+   Artwork/print-file slots deliberately retain their existing free/square frame. */
+.app .li-thumb { height: auto; aspect-ratio: 4 / 5; border: 0; background: var(--product-photo-bg); }
+.app .li-thumb > .product-image { width: 100%; height: auto; }
+.app .pe-m,
+.ops-dialog .pe-pick-item { aspect-ratio: 4 / 5; background: var(--product-photo-bg); }
+.app .pe-m img,
+.ops-dialog .pe-pick-item img { object-fit: contain; padding: 0; display: block; }
+.app .pe-var-img { width: 44px; height: 55px; background: var(--product-photo-bg); }
+.app .pe-var-img.sm { width: 30px; height: 37.5px; }
+.app .pe-var-img img { object-fit: contain; }
+/* Higher specificity than the editor's existing embedded styles; no logic edit. */
+.app .ops-product-editor .pe-mockup-slot { width: 84px; height: 105px; padding: 0; border: 0; background: var(--product-photo-bg); }
+.app .ops-product-editor .pe-mockup-slot.sm { width: 64px; height: 80px; padding: 0; }
+.app .ops-product-editor .pe-mockup-slot .slot-img { padding: 0; }
+/* Collection covers may reuse a product mockup, but campaign banners and
+   artwork retain their independent formats. Override only known mockup assets. */
+.app .t td div:has(> img[src*="/drop01/mockups/"]),
+.app .ph:has(> img[src*="/drop01/mockups/"]),
+.ops-dialog .ph:has(> img[alt="Ảnh bộ sưu tập"][src*="/drop01/mockups/"]) {
+  aspect-ratio: 4 / 5 !important;
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: var(--product-photo-bg) !important;
+}
+.app .t td div > img[src*="/drop01/mockups/"],
+.app .ph > img[src*="/drop01/mockups/"],
+.ops-dialog .ph > img[alt="Ảnh bộ sưu tập"][src*="/drop01/mockups/"] { object-fit: contain; padding: 0 !important; }
+
+/* Product image edit modal is portalled outside .app. Scope to its existing
+   zoom-image control, never to artwork lightboxes or generic banner uploads. */
+.ops-dialog button[title="Bấm để xem ảnh phóng to"] {
+  aspect-ratio: 4 / 5 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: var(--product-photo-bg) !important;
+}
